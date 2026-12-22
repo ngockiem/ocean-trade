@@ -1,0 +1,570 @@
+{
+  "seafood": {
+    "slug": "seafood",
+    "num": "01",
+    "heroImg": "/images/news_topic_seafood_industry_dossier.webp",
+    "frameworkImg": "/images/news_article_06_product_specifications_guide.webp",
+    "ctaHref": "/products#seafood-division",
+    "nextSlug": "frozen",
+    "articles": [
+      {
+        "id": "art1",
+        "img": "/images/news_article_01_seafood_sourcing_strategy.webp",
+        "dateEn": "Oct 2026",
+        "dateVi": "Tháng 10/2026",
+        "catEn": "SEAFOOD INSIGHTS",
+        "catVi": "THỦY HẢI SẢN",
+        "titleEn": "Key Factors to Consider When Sourcing Seafood Products.",
+        "titleVi": "Những yếu tố cốt lõi cần lưu ý khi tìm nguồn cung thủy hải sản.",
+        "descEn": "An overview of product specifications, sourcing considerations, and important factors in seafood trading.",
+        "descVi": "Tổng quan về quy cách sản phẩm, tiêu chí nguồn hàng và các yếu tố quan trọng trong giao dịch thủy hải sản."
+      },
+      {
+        "id": "art6",
+        "img": "/images/news_article_06_product_specifications_guide.webp",
+        "dateEn": "Aug 2026",
+        "dateVi": "Tháng 08/2026",
+        "catEn": "SEAFOOD INSIGHTS",
+        "catVi": "THỦY HẢI SẢN",
+        "titleEn": "Why Product Specifications Matter in Seafood Trading.",
+        "titleVi": "Tại sao quy cách sản phẩm đóng vai trò then chốt trong thương mại thủy sản.",
+        "descEn": "Understanding product type, size, grade, origin, packaging, and other important trading specifications.",
+        "descVi": "Hiểu rõ chủng loại, kích cỡ, phân hạng, xuất xứ, đóng gói và các thông số giao dịch quan trọng."
+      }
+    ],
+    "en": {
+      "breadcrumb": "TOPIC 01",
+      "eyebrow": "INDUSTRY DOSSIER — TOPIC 01",
+      "title": "Seafood Industry",
+      "heroDesc": "Strategic perspectives on seafood sourcing, species specifications, seasonal coordination, and international B2B trade standards.",
+      "ctaText": "Explore Seafood Division",
+      "focusMetric": "Sourcing & Specs",
+      "focusNote": "Dedicated B2B overview covering product grading, cold-chain handling, and buyer alignment.",
+      "execHeading": "Why Disciplined Seafood Sourcing Defines Long-Term Commercial Reliability.",
+      "execP1": "International seafood buyers operate in a market shaped by seasonal harvests, diverse species presentations, and strict cold-chain expectations. Success requires more than sourcing product—it depends on aligning commercial specifications, packaging durability, and delivery schedules before cargo moves.",
+      "execP2": "Through structured partner coordination, OCEANTRADE bridges regional seafood supply with wholesale, foodservice, and import distribution programs worldwide.",
+      "pillars": [
+        {
+          "tag": "PILLAR 01",
+          "title": "Species & Grade Precision",
+          "desc": "Clear alignment on cut style, size count, and net-weight glazing before order confirmation."
+        },
+        {
+          "tag": "PILLAR 02",
+          "title": "Seasonal Supply Planning",
+          "desc": "Coordinating procurement calendars with harvest windows to keep inventory predictable."
+        },
+        {
+          "tag": "PILLAR 03",
+          "title": "Export-Ready Packaging",
+          "desc": "Moisture-resistant cartons and destination-compliant labels built for reefer transit."
+        }
+      ],
+      "frameworkHeading": "Key Standards Guiding Every Seafood Transaction",
+      "frameworkCards": [
+        {
+          "icon": "fact_check",
+          "title": "Specification Sheets",
+          "desc": "Every order begins with documented species, trim, size, and pack terms."
+        },
+        {
+          "icon": "ac_unit",
+          "title": "Cold-Chain Discipline",
+          "desc": "Continuous frozen storage and reefer container temperature verification."
+        },
+        {
+          "icon": "description",
+          "title": "Document Alignment",
+          "desc": "Pre-sailing verification of packing lists, invoices, and origin paperwork."
+        },
+        {
+          "icon": "handshake",
+          "title": "Direct Partner Desk",
+          "desc": "Transparent communication from inquiry through destination port arrival."
+        }
+      ],
+      "articlesHeading": "Articles in Seafood Industry",
+      "nextLabel": "02 — Frozen Food"
+    },
+    "vi": {
+      "breadcrumb": "CHỦ ĐỀ 01",
+      "eyebrow": "HỒ SƠ CHUYÊN NGÀNH — CHỦ ĐỀ 01",
+      "title": "Ngành Thủy hải sản",
+      "heroDesc": "Góc nhìn chiến lược về tìm nguồn cung thủy hải sản, quy cách chủng loại, điều phối mùa vụ và chuẩn mực thương mại B2B quốc tế.",
+      "ctaText": "Xem Danh mục Thủy hải sản",
+      "focusMetric": "Nguồn cung & Quy cách",
+      "focusNote": "Tổng quan chuyên sâu B2B về phân hạng sản phẩm, chuỗi lạnh và đồng bộ yêu cầu đối tác.",
+      "execHeading": "Tại sao sự chỉn chu trong nguồn cung thủy hải sản quyết định độ tin cậy dài hạn.",
+      "execP1": "Các đối tác nhập khẩu thủy hải sản hoạt động trong thị trường chịu tác động bởi mùa vụ, đa dạng quy cách sơ chế và yêu cầu khắt khe về chuỗi lạnh. Thành công đòi hỏi sự thống nhất chặt chẽ về thông số kỹ thuật, bao bì và lịch giao nhận trước khi xuất hàng.",
+      "execP2": "Thông qua phối hợp bài bản, OCEANTRADE kết nối nguồn thủy hải sản chất lượng với các kênh phân phối bán sỉ và dịch vụ ẩm thực toàn cầu.",
+      "pillars": [
+        {
+          "tag": "TRỤ CỘT 01",
+          "title": "Chuẩn xác Chủng loại & Cỡ",
+          "desc": "Thống nhất quy cách cắt, dải kích cỡ và tỷ lệ mạ băng trước khi chốt đơn."
+        },
+        {
+          "tag": "TRỤ CỘT 02",
+          "title": "Kế hoạch theo Mùa vụ",
+          "desc": "Điều phối lịch đặt hàng bám sát chu kỳ thu hoạch để giữ nguồn cung ổn định."
+        },
+        {
+          "tag": "TRỤ CỘT 03",
+          "title": "Bao bì Chuẩn Xuất khẩu",
+          "desc": "Thùng carton chống ẩm và nhãn mác đúng chuẩn vận tải container lạnh."
+        }
+      ],
+      "frameworkHeading": "Chuẩn mực Cốt lõi trong Từng Giao dịch Thủy hải sản",
+      "frameworkCards": [
+        {
+          "icon": "fact_check",
+          "title": "Bảng Quy cách Chi tiết",
+          "desc": "Mỗi đơn hàng đều có hồ sơ rõ ràng về loài, dạng cắt, cỡ và đóng gói."
+        },
+        {
+          "icon": "ac_unit",
+          "title": "Kỷ luật Chuỗi lạnh",
+          "desc": "Kiểm soát nhiệt độ xuyên suốt từ kho lạnh đến container vận chuyển."
+        },
+        {
+          "icon": "description",
+          "title": "Đồng bộ Chứng từ",
+          "desc": "Đối chiếu phiếu đóng gói, hóa đơn và giấy tờ xuất xứ trước ngày tàu chạy."
+        },
+        {
+          "icon": "handshake",
+          "title": "Đầu mối Trực tiếp",
+          "desc": "Trao đổi minh bạch từ lúc báo giá đến khi hàng cập cảng đích."
+        }
+      ],
+      "articlesHeading": "Bài viết thuộc Chủ đề Thủy hải sản",
+      "nextLabel": "02 — Thực phẩm Đông lạnh"
+    }
+  },
+  "frozen": {
+    "slug": "frozen",
+    "num": "02",
+    "heroImg": "/images/news_topic_frozen_food_dossier.webp",
+    "frameworkImg": "/images/news_article_02_frozen_food_trading_standards.webp",
+    "ctaHref": "/products#frozen-division",
+    "nextSlug": "trade",
+    "articles": [
+      {
+        "id": "art2",
+        "img": "/images/news_article_02_frozen_food_trading_standards.webp",
+        "dateEn": "Oct 2026",
+        "dateVi": "Tháng 10/2026",
+        "catEn": "FROZEN FOOD",
+        "catVi": "THỰC PHẨM ĐÔNG LẠNH",
+        "titleEn": "Understanding Frozen Food Products and Their Trading Requirements.",
+        "titleVi": "Hiểu về thực phẩm đông lạnh và các yêu cầu trong giao dịch thương mại.",
+        "descEn": "Explore the product characteristics, packaging considerations, and specifications relevant to frozen food trading.",
+        "descVi": "Khám phá đặc tính sản phẩm, quy cách đóng gói và các thông số kỹ thuật đối với thực phẩm đông lạnh."
+      },
+      {
+        "id": "art7",
+        "img": "/images/news_article_07_cold_chain_packaging.webp",
+        "dateEn": "Jul 2026",
+        "dateVi": "Tháng 07/2026",
+        "catEn": "FROZEN FOOD",
+        "catVi": "THỰC PHẨM ĐÔNG LẠNH",
+        "titleEn": "Cold-Chain Packaging Standards for Long-Distance Frozen Shipments.",
+        "titleVi": "Tiêu chuẩn đóng gói chuỗi lạnh cho lô hàng đông lạnh đường dài.",
+        "descEn": "How carton durability, inner liners, and glazing consistency protect frozen food quality during maritime transit.",
+        "descVi": "Cách quy cách thùng carton, túi lót và độ đồng đều lớp mạ băng bảo vệ chất lượng thực phẩm khi vận chuyển."
+      }
+    ],
+    "en": {
+      "breadcrumb": "TOPIC 02",
+      "eyebrow": "INDUSTRY DOSSIER — TOPIC 02",
+      "title": "Frozen Food",
+      "heroDesc": "In-depth guidance on frozen meat, poultry, and processed food specifications, carton durability, and cold-chain trading continuity.",
+      "ctaText": "Explore Frozen Food Division",
+      "focusMetric": "Cold-Chain & Pack",
+      "focusNote": "Focused on IQF/block formats, protective packaging, and stable B2B distribution.",
+      "execHeading": "Protecting Product Integrity Across Every Mile of Frozen Food Trade.",
+      "execP1": "Frozen food trading demands precision in freezing formats, moisture-resistant packaging, and storage discipline. Whether supplying wholesale distributors or foodservice operators, consistent carton weights and clean inner sealing protect product quality from warehouse to kitchen.",
+      "execP2": "OCEANTRADE coordinates import and export frozen food programs tailored to commercial volume and destination market requirements.",
+      "pillars": [
+        {
+          "tag": "PILLAR 01",
+          "title": "IQF & Block Formats",
+          "desc": "Matching portion-ready IQF and bulk block packs to buyer workflows."
+        },
+        {
+          "tag": "PILLAR 02",
+          "title": "Carton & Liner Strength",
+          "desc": "Multi-ply corrugated cartons engineered for sub-zero stacking stability."
+        },
+        {
+          "tag": "PILLAR 03",
+          "title": "Temperature Continuity",
+          "desc": "Verified pre-cooling and reefer setpoints throughout transit."
+        }
+      ],
+      "frameworkHeading": "Core Standards for Frozen Food Coordination",
+      "frameworkCards": [
+        {
+          "icon": "inventory_2",
+          "title": "Packaging Specs",
+          "desc": "Uniform inner bag weights and durable export master cartons."
+        },
+        {
+          "icon": "thermostat",
+          "title": "Sub-Zero Discipline",
+          "desc": "Consistent cold-storage handling from loading dock to destination."
+        },
+        {
+          "icon": "qr_code_2",
+          "title": "Clear Lot Marking",
+          "desc": "Readable production dates and product codes on every carton."
+        },
+        {
+          "icon": "local_shipping",
+          "title": "Container Optimization",
+          "desc": "Planned palletization and weight distribution for reefer freight."
+        }
+      ],
+      "articlesHeading": "Articles in Frozen Food",
+      "nextLabel": "03 — International Trade"
+    },
+    "vi": {
+      "breadcrumb": "CHỦ ĐỀ 02",
+      "eyebrow": "HỒ SƠ CHUYÊN NGÀNH — CHỦ ĐỀ 02",
+      "title": "Thực phẩm Đông lạnh",
+      "heroDesc": "Phân tích chuyên sâu về quy cách thịt, gia cầm và thực phẩm chế biến đông lạnh, độ bền bao bì và tính liên tục của chuỗi lạnh.",
+      "ctaText": "Xem Danh mục Đông lạnh",
+      "focusMetric": "Chuỗi lạnh & Bao bì",
+      "focusNote": "Tập trung vào quy cách IQF/đông block, đóng gói bảo vệ và phân phối B2B ổn định.",
+      "execHeading": "Bảo toàn Chất lượng Sản phẩm trên Mọi Chặng đường Thương mại Đông lạnh.",
+      "execP1": "Thương mại thực phẩm đông lạnh đòi hỏi độ chính xác cao về phương thức cấp đông, bao bì chống ẩm và kỷ luật nhiệt độ. Từ nhà phân phối sỉ đến bếp ăn công nghiệp, sự đồng đều về trọng lượng thùng và lớp niêm phong giúp giữ trọn chất lượng.",
+      "execP2": "OCEANTRADE điều phối các đơn hàng thực phẩm đông lạnh xuất nhập khẩu phù hợp với quy mô thương mại và tiêu chuẩn từng thị trường.",
+      "pillars": [
+        {
+          "tag": "TRỤ CỘT 01",
+          "title": "Định dạng IQF & Block",
+          "desc": "Lựa chọn cấp đông rời hoặc đông block sát với quy trình sử dụng."
+        },
+        {
+          "tag": "TRỤ CỘT 02",
+          "title": "Độ bền Thùng & Túi lót",
+          "desc": "Thùng carton nhiều lớp chịu lực tốt trong môi trường kho âm sâu."
+        },
+        {
+          "tag": "TRỤ CỘT 03",
+          "title": "Nhiệt độ Liên tục",
+          "desc": "Kiểm soát làm lạnh trước khi đóng hàng và nhiệt độ container lạnh."
+        }
+      ],
+      "frameworkHeading": "Chuẩn mực Điều phối Thực phẩm Đông lạnh",
+      "frameworkCards": [
+        {
+          "icon": "inventory_2",
+          "title": "Quy cách Đóng gói",
+          "desc": "Trọng lượng túi lẻ đồng đều và thùng carton xuất khẩu bền chắc."
+        },
+        {
+          "icon": "thermostat",
+          "title": "Kiểm soát Nhiệt độ",
+          "desc": "Bảo quản lạnh xuyên suốt từ kho xuất đến cảng đích."
+        },
+        {
+          "icon": "qr_code_2",
+          "title": "Ký mã hiệu Rõ ràng",
+          "desc": "Ngày sản xuất và mã lô in rõ nét trên từng thùng hàng."
+        },
+        {
+          "icon": "local_shipping",
+          "title": "Tối ưu Container",
+          "desc": "Sắp xếp pallet và phân bổ tải trọng hợp lý cho vận tải lạnh."
+        }
+      ],
+      "articlesHeading": "Bài viết thuộc Chủ đề Thực phẩm Đông lạnh",
+      "nextLabel": "03 — Thương mại Quốc tế"
+    }
+  },
+  "trade": {
+    "slug": "trade",
+    "num": "03",
+    "heroImg": "/images/news_topic_international_trade_dossier.webp",
+    "frameworkImg": "/images/trade_export_outbound_container_loading.webp",
+    "ctaHref": "/import-export",
+    "nextSlug": "trends",
+    "articles": [
+      {
+        "id": "art3",
+        "img": "/images/news_article_03_import_export_workflow.webp",
+        "dateEn": "Sep 2026",
+        "dateVi": "Tháng 09/2026",
+        "catEn": "IMPORT & EXPORT",
+        "catVi": "XUẤT NHẬP KHẨU",
+        "titleEn": "An Introduction to the Seafood Import and Export Process.",
+        "titleVi": "Giới thiệu quy trình xuất nhập khẩu thủy hải sản quốc tế.",
+        "descEn": "Learn about the key stages involved in product sourcing, commercial coordination, and international food trading.",
+        "descVi": "Tìm hiểu các giai đoạn chính trong tìm nguồn cung, phối hợp thương mại và giao dịch thực phẩm quốc tế."
+      },
+      {
+        "id": "art8",
+        "img": "/images/news_article_08_trade_documentation.webp",
+        "dateEn": "Jul 2026",
+        "dateVi": "Tháng 07/2026",
+        "catEn": "IMPORT & EXPORT",
+        "catVi": "XUẤT NHẬP KHẨU",
+        "titleEn": "Coordinating Commercial Documentation Across Border Markets.",
+        "titleVi": "Phối hợp chứng từ thương mại giữa các thị trường xuất nhập khẩu.",
+        "descEn": "Why early alignment on packing lists, health certificates, and labeling requirements prevents port clearance delays.",
+        "descVi": "Lý do việc thống nhất sớm phiếu đóng gói, kiểm dịch và nhãn mác giúp hạn chế chậm trễ thông quan."
+      }
+    ],
+    "en": {
+      "breadcrumb": "TOPIC 03",
+      "eyebrow": "INDUSTRY DOSSIER — TOPIC 03",
+      "title": "International Trade",
+      "heroDesc": "Structured guidance on cross-border import and export workflows, Incoterms alignment, commercial documentation, and partner coordination.",
+      "ctaText": "Explore Import & Export",
+      "focusMetric": "Cross-Border Flow",
+      "focusNote": "Covering commercial terms, pre-sailing document checks, and port-to-port coordination.",
+      "execHeading": "Disciplined Coordination From Commercial Inquiry to Destination Port.",
+      "execP1": "Cross-border food trading succeeds when commercial terms, shipping schedules, and customs paperwork move in lockstep. Early verification of proforma terms, HS codes, and destination labeling prevents costly port delays.",
+      "execP2": "OCEANTRADE manages both outbound Vietnamese seafood exports and inbound frozen food imports with clear, responsive commercial oversight.",
+      "pillars": [
+        {
+          "tag": "PILLAR 01",
+          "title": "Clear Incoterms",
+          "desc": "Defined freight, insurance, and risk transfer terms on every contract."
+        },
+        {
+          "tag": "PILLAR 02",
+          "title": "Pre-Sailing Verification",
+          "desc": "Draft approval of invoices, packing lists, and origin paperwork."
+        },
+        {
+          "tag": "PILLAR 03",
+          "title": "Two-Way Trade Desk",
+          "desc": "Balanced expertise across export and import commercial operations."
+        }
+      ],
+      "frameworkHeading": "Operational Pillars of International Food Trade",
+      "frameworkCards": [
+        {
+          "icon": "gavel",
+          "title": "Contract Clarity",
+          "desc": "Transparent proforma terms covering specs, volume, and payment."
+        },
+        {
+          "icon": "assignment_turned_in",
+          "title": "Document Accuracy",
+          "desc": "Verified consignee details, HS codes, and health paperwork."
+        },
+        {
+          "icon": "directions_boat",
+          "title": "Reefer Scheduling",
+          "desc": "Coordinated container booking and vessel cut-off milestones."
+        },
+        {
+          "icon": "support_agent",
+          "title": "Proactive Updates",
+          "desc": "Timely status communication from loading to customs release."
+        }
+      ],
+      "articlesHeading": "Articles in International Trade",
+      "nextLabel": "04 — Market Perspectives"
+    },
+    "vi": {
+      "breadcrumb": "CHỦ ĐỀ 03",
+      "eyebrow": "HỒ SƠ CHUYÊN NGÀNH — CHỦ ĐỀ 03",
+      "title": "Thương mại Quốc tế",
+      "heroDesc": "Hướng dẫn bài bản về quy trình xuất nhập khẩu xuyên biên giới, điều kiện Incoterms, chứng từ thương mại và phối hợp đối tác.",
+      "ctaText": "Xem Hoạt động Xuất nhập khẩu",
+      "focusMetric": "Giao thương Quốc tế",
+      "focusNote": "Bao quát điều kiện thương mại, rà soát chứng từ trước tàu chạy và phối hợp cảng đi - đến.",
+      "execHeading": "Điều phối Chặt chẽ từ Hỏi hàng Thương mại đến Cảng Đích.",
+      "execP1": "Thương mại thực phẩm xuyên biên giới đạt hiệu quả khi điều khoản hợp đồng, lịch tàu và chứng từ hải quan được đồng bộ từ sớm. Việc đối chiếu mã HS, nhãn mác và phiếu đóng gói trước ngày xuất tàu giúp giảm thiểu rủi ro chậm thông quan.",
+      "execP2": "OCEANTRADE vận hành đồng thời mảng xuất khẩu thủy hải sản và nhập khẩu thực phẩm đông lạnh với quy trình giám sát thương mại rõ ràng.",
+      "pillars": [
+        {
+          "tag": "TRỤ CỘT 01",
+          "title": "Minh bạch Incoterms",
+          "desc": "Phân định rõ trách nhiệm cước, bảo hiểm và chuyển giao rủi ro."
+        },
+        {
+          "tag": "TRỤ CỘT 02",
+          "title": "Rà soát Trước Xuất tàu",
+          "desc": "Duyệt bản nháp hóa đơn, phiếu đóng gói và chứng từ xuất xứ."
+        },
+        {
+          "tag": "TRỤ CỘT 03",
+          "title": "Thương mại Hai chiều",
+          "desc": "Kinh nghiệm vận hành song song cả hoạt động xuất khẩu và nhập khẩu."
+        }
+      ],
+      "frameworkHeading": "Trụ cột Vận hành Thương mại Quốc tế",
+      "frameworkCards": [
+        {
+          "icon": "gavel",
+          "title": "Hợp đồng Rõ ràng",
+          "desc": "Thống nhất quy cách, sản lượng và điều khoản thanh toán minh bạch."
+        },
+        {
+          "icon": "assignment_turned_in",
+          "title": "Chứng từ Chính xác",
+          "desc": "Kiểm tra kỹ thông tin người nhận, mã HS và giấy kiểm dịch."
+        },
+        {
+          "icon": "directions_boat",
+          "title": "Lịch Container Lạnh",
+          "desc": "Phối hợp đặt chỗ tàu và bám sát thời hạn hạ bãi."
+        },
+        {
+          "icon": "support_agent",
+          "title": "Cập nhật Chủ động",
+          "desc": "Thông báo tiến độ kịp thời từ lúc đóng hàng đến khi thông quan."
+        }
+      ],
+      "articlesHeading": "Bài viết thuộc Chủ đề Thương mại Quốc tế",
+      "nextLabel": "04 — Góc nhìn Thị trường"
+    }
+  },
+  "trends": {
+    "slug": "trends",
+    "num": "04",
+    "heroImg": "/images/news_topic_market_perspectives_dossier.webp",
+    "frameworkImg": "/images/news_featured_global_seafood_trade_routes.webp",
+    "ctaHref": "/news",
+    "nextSlug": "seafood",
+    "articles": [
+      {
+        "id": "art4",
+        "img": "/images/news_article_04_global_market_perspectives.webp",
+        "dateEn": "Sep 2026",
+        "dateVi": "Tháng 09/2026",
+        "catEn": "MARKET TRENDS",
+        "catVi": "XU HƯỚNG THỊ TRƯỜNG",
+        "titleEn": "How Global Food Demand Shapes International Trading Opportunities.",
+        "titleVi": "Nhu cầu thực phẩm toàn cầu định hình cơ hội thương mại quốc tế ra sao.",
+        "descEn": "An overview of changing market demand and the importance of understanding customer requirements.",
+        "descVi": "Tổng quan về sự thay đổi của nhu cầu thị trường và tầm quan trọng của việc nắm bắt yêu cầu khách hàng."
+      },
+      {
+        "id": "featured",
+        "img": "/images/news_featured_global_seafood_trade_routes.webp",
+        "dateEn": "Oct 2026",
+        "dateVi": "Tháng 10/2026",
+        "catEn": "INDUSTRY INSIGHTS",
+        "catVi": "GÓC NHÌN NGÀNH",
+        "titleEn": "Understanding the Changing Landscape of Global Seafood Trade.",
+        "titleVi": "Hiểu về bức tranh đang thay đổi của thương mại thủy hải sản toàn cầu.",
+        "descEn": "Explore the factors shaping seafood sourcing, international trading relationships, and evolving market expectations.",
+        "descVi": "Khám phá các yếu tố định hình nguồn cung thủy hải sản, quan hệ hợp tác quốc tế và kỳ vọng thị trường."
+      }
+    ],
+    "en": {
+      "breadcrumb": "TOPIC 04",
+      "eyebrow": "INDUSTRY DOSSIER — TOPIC 04",
+      "title": "Market Perspectives",
+      "heroDesc": "Tracking evolving global food demand, portion-control preferences, and long-term partnership trends across B2B seafood and frozen food markets.",
+      "ctaText": "Explore Quality Standards",
+      "focusMetric": "Demand & Trends",
+      "focusNote": "Insights into buyer expectations, value-added cuts, and regional market alignment.",
+      "execHeading": "Adapting Product Assortments to Evolving Global Food Demand.",
+      "execP1": "Wholesale, foodservice, and retail buyers increasingly favor consistent portion sizing, clean-trimmed cuts, and reliable year-round supply programs. Understanding how regional markets evolve helps trading partners stay commercially relevant.",
+      "execP2": "OCEANTRADE combines market observation with practical sourcing flexibility to support long-term partner growth.",
+      "pillars": [
+        {
+          "tag": "PILLAR 01",
+          "title": "Portion-Controlled Cuts",
+          "desc": "Growing demand for uniform weights that simplify kitchen prep."
+        },
+        {
+          "tag": "PILLAR 02",
+          "title": "Program Continuity",
+          "desc": "Shift from spot buying to scheduled multi-shipment supply."
+        },
+        {
+          "tag": "PILLAR 03",
+          "title": "Regional Tailoring",
+          "desc": "Aligning species, glazing, and carton sizes to local channels."
+        }
+      ],
+      "frameworkHeading": "Market Signals Shaping B2B Food Trading",
+      "frameworkCards": [
+        {
+          "icon": "trending_up",
+          "title": "Demand Alignment",
+          "desc": "Matching procurement assortments with active foodservice trends."
+        },
+        {
+          "icon": "tune",
+          "title": "Flexible Specs",
+          "desc": "Adapting pack weights and trim grades for specific buyer channels."
+        },
+        {
+          "icon": "public",
+          "title": "Multi-Market Reach",
+          "desc": "Serving diverse regional expectations with clear communication."
+        },
+        {
+          "icon": "verified",
+          "title": "Quality Consistency",
+          "desc": "Delivering repeatable standards across consecutive orders."
+        }
+      ],
+      "articlesHeading": "Articles in Market Perspectives",
+      "nextLabel": "01 — Seafood Industry"
+    },
+    "vi": {
+      "breadcrumb": "CHỦ ĐỀ 04",
+      "eyebrow": "HỒ SƠ CHUYÊN NGÀNH — CHỦ ĐỀ 04",
+      "title": "Góc nhìn Thị trường",
+      "heroDesc": "Theo dõi sự dịch chuyển nhu cầu thực phẩm toàn cầu, xu hướng định lượng chuẩn và hợp tác dài hạn trong thương mại thủy sản và đông lạnh.",
+      "ctaText": "Xem Tiêu chuẩn Chất lượng",
+      "focusMetric": "Nhu cầu & Xu hướng",
+      "focusNote": "Phân tích kỳ vọng đối tác, sản phẩm cắt gọn và sự phù hợp theo từng thị trường.",
+      "execHeading": "Điều chỉnh Danh mục Sản phẩm Bám sát Nhu cầu Thực phẩm Toàn cầu.",
+      "execP1": "Các nhà phân phối sỉ, chuỗi nhà hàng và bán lẻ ngày càng ưu tiên sản phẩm định lượng đồng đều, sơ chế sạch và kế hoạch cung ứng ổn định quanh năm. Nắm bắt xu hướng giúp các bên thương mại tối ưu hiệu quả kinh doanh.",
+      "execP2": "OCEANTRADE kết hợp sự am hiểu thị trường với khả năng kết nối nguồn hàng linh hoạt để đồng hành cùng đối tác.",
+      "pillars": [
+        {
+          "tag": "TRỤ CỘT 01",
+          "title": "Định lượng Chuẩn hóa",
+          "desc": "Nhu cầu tăng cao với sản phẩm chia phần đồng đều cho bếp ăn."
+        },
+        {
+          "tag": "TRỤ CỘT 02",
+          "title": "Cung ứng Liên tục",
+          "desc": "Chuyển dịch từ mua đơn lẻ sang kế hoạch giao hàng định kỳ."
+        },
+        {
+          "tag": "TRỤ CỘT 03",
+          "title": "Tùy biến Bản địa",
+          "desc": "Điều chỉnh chủng loại, mạ băng và quy cách thùng theo khu vực."
+        }
+      ],
+      "frameworkHeading": "Tín hiệu Thị trường Định hình Thương mại B2B",
+      "frameworkCards": [
+        {
+          "icon": "trending_up",
+          "title": "Bám sát Nhu cầu",
+          "desc": "Kết nối danh mục nguồn hàng sát với xu hướng tiêu thụ thực tế."
+        },
+        {
+          "icon": "tune",
+          "title": "Quy cách Linh hoạt",
+          "desc": "Điều chỉnh trọng lượng đóng gói và phân hạng theo kênh bán."
+        },
+        {
+          "icon": "public",
+          "title": "Đa dạng Thị trường",
+          "desc": "Đáp ứng tiêu chuẩn riêng của từng khu vực nhập khẩu."
+        },
+        {
+          "icon": "verified",
+          "title": "Ổn định Chất lượng",
+          "desc": "Duy trì chuẩn mực đồng nhất qua các đơn hàng nối tiếp."
+        }
+      ],
+      "articlesHeading": "Bài viết thuộc Chủ đề Góc nhìn Thị trường",
+      "nextLabel": "01 — Ngành Thủy hải sản"
+    }
+  }
+}
