@@ -1,0 +1,1251 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OCEANTRADE — Topic Dossier | Industry Insights</title>
+  <link rel="icon" type="image/svg+xml" href="../../images/oceantrade-favicon.svg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#092C45',
+        'on-deep-navy': '#FFFFFF',
+        'ocean-blue': '#126782',
+        'on-ocean-blue': '#FFFFFF',
+        'accent-aqua': '#38A6B5',
+        'on-accent-aqua': '#092C45',
+        'ice-blue': '#EAF4F6',
+        'on-ice-blue': '#102F43',
+        'warm-white': '#F7F8F6',
+        'on-warm-white': '#102F43',
+        'pure-white': '#FFFFFF',
+        'on-pure-white': '#102F43',
+        'text-dark': '#102F43',
+        'text-muted': '#687F8B',
+        'text-light-muted': '#9FB8C5',
+        'outline': '#D5E1E5',
+        'outline-dark': '#1E4763',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'md': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"DM Sans"', '"Be Vietnam Pro"', 'sans-serif'],
+        'nav': ['"DM Sans"', '"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"DM Sans"', '"Be Vietnam Pro"', 'sans-serif'],
+        'brand': ['"DM Sans"', '"Be Vietnam Pro"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['70px', { lineHeight: '76px', letterSpacing: '-1.4px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-md-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'nav-item': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '500' }],
+        'brand-title': ['18px', { lineHeight: '20px', letterSpacing: '1.2px', fontWeight: '800' }],
+        'brand-vi': ['12px', { lineHeight: '12px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'brand-en': ['12px', { lineHeight: '12px', letterSpacing: '1.0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-zoom': '500ms',
+        'section-reveal': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'section-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+        'section-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .editorial-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+    .editorial-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 100%;
+      height: 1px;
+      background-color: currentColor;
+      transform: scaleX(0.35);
+      transform-origin: left;
+      transition: transform 250ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .editorial-link:hover::after {
+      transform: scaleX(1);
+    }
+    .brand-sub-vi {
+      font-size: 9px;
+      line-height: 12px;
+      letter-spacing: 0.04em;
+    }
+    .brand-sub-en {
+      font-size: 8px;
+      line-height: 11px;
+      letter-spacing: 0.08em;
+    }
+    .btn-sweep {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      transition: color 520ms cubic-bezier(0.22, 1, 0.36, 1), border-color 520ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-sweep::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background-color: var(--btn-fill, #FFFFFF);
+      clip-path: circle(0% at 0% 0%);
+      transition: clip-path 620ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-sweep:hover::before,
+    .btn-sweep:focus-visible::before {
+      clip-path: circle(160% at 0% 0%);
+    }
+    .btn-sweep-light {
+      --btn-fill: #FFFFFF;
+    }
+    .btn-sweep-light:hover,
+    .btn-sweep-light:focus-visible {
+      color: #092C45 !important;
+      border-color: #FFFFFF !important;
+    }
+    .btn-sweep-ocean {
+      --btn-fill: #126782;
+    }
+    .btn-sweep-ocean:hover,
+    .btn-sweep-ocean:focus-visible {
+      color: #FFFFFF !important;
+    }
+  </style>
+</head>
+<body class="bg-warm-white text-text-dark font-body antialiased selection:bg-accent-aqua selection:text-deep-navy">
+
+  <!-- STICKY EDITORIAL HEADER (SHARED SHELL) -->
+  <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-colors duration-section-reveal ease-section-reveal bg-transparent text-on-deep-navy">
+    <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-gutter-xl min-h-[76px] flex items-center justify-between gap-gutter-md">
+
+      <!-- HORIZONTAL LOGO -->
+      <a href="../oceantrade-homepage/OceanTradeHomepage.html" class="flex items-center gap-3 shrink-0 group" aria-label="OCEANTRADE Home">
+        <svg class="w-12 h-8 shrink-0" viewBox="0 0 64 38" fill="none" aria-hidden="true">
+          <path class="logo-primary-fill transition-colors duration-state-change" d="M3 21.5C6.8 15.6 10.6 13.4 14 12.5C16.5 7.5 21.5 5.5 25.5 6.2C23.5 8.5 22.8 10.6 23 12.2C28.5 13.5 32.5 16.5 35.5 17.6C30.5 17.8 26 15.6 20.5 15.4C15.2 15.2 11.2 17.6 9.2 21.2C11.2 24.4 14 26.2 16.8 26.8C18.2 23.8 21.2 21.8 25 22.2C23.4 23.8 22.6 25.6 22.8 27.2C27.5 26.4 31.8 22.4 36.2 16.8C41.2 10.4 47.5 8.2 55.5 10.2C48.2 10.8 43.2 14.5 38.6 20.6C33.4 27.5 26.8 31.2 18.5 31.2C11.2 31.2 5.8 27.4 3 21.5Z" fill="#FFFFFF"></path>
+          <path d="M25 32.2C33.5 31.6 39.2 26.2 44.5 20.4C48.8 15.6 53.5 13.6 59.5 14.4C54.2 15.2 50.2 18.2 46.2 22.8C40.8 29 34.2 33.2 25 32.2Z" fill="#38A6B5"></path>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-display text-brand-title tracking-widest uppercase leading-none" data-design-text-token="brand-title">OCEANTRADE</span>
+          <span class="logo-sub-vi hidden sm:block font-brand brand-sub-vi uppercase mt-0.5 opacity-90">THƯƠNG MẠI THỦY HẢI SẢN &amp; THỰC PHẨM ĐÔNG LẠNH</span>
+          <span class="logo-sub-en hidden sm:block font-brand brand-sub-en uppercase opacity-75">SEAFOOD &amp; FROZEN FOOD TRADING</span>
+        </div>
+      </a>
+
+      <!-- CENTERED DESKTOP NAVIGATION (ACTIVE: NEWS & INSIGHTS) -->
+      <nav class="hidden xl:flex items-center gap-gutter-md" aria-label="Primary Navigation">
+        <a href="../oceantrade-homepage/OceanTradeHomepage.html" class="font-nav text-nav-item hover:text-accent-aqua transition-colors duration-state-change whitespace-nowrap" data-i18n="nav_home">Home</a>
+        <a href="../oceantrade-about/OceanTradeAbout.html" class="font-nav text-nav-item hover:text-accent-aqua transition-colors duration-state-change whitespace-nowrap" data-i18n="nav_about">About Us</a>
+
+        <!-- Products Dropdown -->
+        <div class="relative group" id="products-dropdown-wrap">
+          <button type="button" id="products-dropdown-btn" aria-expanded="false" aria-haspopup="true" class="inline-flex items-center gap-1 font-nav text-nav-item hover:text-accent-aqua py-1 transition-colors duration-state-change whitespace-nowrap">
+            <span data-i18n="nav_products">Products</span>
+            <span class="material-symbols-outlined text-body-md">expand_more</span>
+          </button>
+          <div id="products-dropdown-menu" class="hidden group-hover:block absolute left-0 top-full pt-2 w-60">
+            <div class="bg-pure-white text-text-dark border border-outline rounded-sm p-gutter-sm shadow-sm">
+              <a href="../oceantrade-products/OceanTradeProducts.html#seafood-division" class="block px-gutter-md py-gutter-sm rounded-xs hover:bg-ice-blue transition-colors duration-state-change">
+                <span class="block font-nav text-nav-item text-deep-navy" data-i18n="nav_seafood">Seafood</span>
+                <span class="block font-body text-body-md text-text-muted" data-i18n="nav_seafood_sub">Shrimp, Salmon, White Fish, Squid</span>
+              </a>
+              <a href="../oceantrade-products/OceanTradeProducts.html#frozen-division" class="block px-gutter-md py-gutter-sm rounded-xs hover:bg-ice-blue transition-colors duration-state-change mt-1">
+                <span class="block font-nav text-nav-item text-deep-navy" data-i18n="nav_frozen">Frozen Food</span>
+                <span class="block font-body text-body-md text-text-muted" data-i18n="nav_frozen_sub">Frozen Meat, Poultry &amp; Processed</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="../oceantrade-trade/OceanTradeTrade.html" class="font-nav text-nav-item hover:text-accent-aqua transition-colors duration-state-change whitespace-nowrap" data-i18n="nav_trade">Import &amp; Export</a>
+        <a href="../oceantrade-quality/OceanTradeQuality.html" class="font-nav text-nav-item hover:text-accent-aqua transition-colors duration-state-change whitespace-nowrap" data-i18n="nav_quality">Quality</a>
+        <a href="../oceantrade-news/OceanTradeNews.html" aria-current="page" class="font-nav text-nav-item text-accent-aqua border-b border-accent-aqua py-1 transition-colors duration-state-change whitespace-nowrap" data-i18n="nav_news">News &amp; Insights</a>
+        <a href="../oceantrade-contact/OceanTradeContact.html" class="font-nav text-nav-item hover:text-accent-aqua transition-colors duration-state-change whitespace-nowrap" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <!-- RIGHT ACTIONS: LANGUAGE + REQUEST A QUOTE -->
+      <div class="flex items-center gap-gutter-sm shrink-0 min-w-0">
+        <div class="hidden sm:flex items-center gap-1 border border-current/25 rounded-xs px-2 py-1" role="group" aria-label="Language switcher">
+          <button type="button" data-lang-btn="en" class="lang-btn font-label text-label-sm uppercase px-1.5 py-0.5 rounded-xs bg-accent-aqua text-on-accent-aqua transition-colors duration-state-change">EN</button>
+          <button type="button" data-lang-btn="vi" class="lang-btn font-label text-label-sm uppercase px-1.5 py-0.5 rounded-xs opacity-80 hover:opacity-100 transition-colors duration-state-change">VI</button>
+        </div>
+
+        <button id="header-quote-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openQuoteModal()" class="btn-sweep btn-sweep-ocean hidden md:inline-flex items-center justify-center px-gutter-lg py-2.5 bg-accent-aqua text-on-accent-aqua rounded-xs font-label text-label-md uppercase tracking-widest">
+          <span data-design-text-token="label-md" data-i18n="cta_quote">Request a Quote</span>
+        </button>
+
+        <button type="button" id="mobile-menu-open" aria-label="Open menu" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded-xs border border-current/30">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 hidden bg-deep-navy text-on-deep-navy flex flex-col justify-between p-gutter-lg overflow-y-auto" aria-hidden="true">
+    <div>
+      <div class="flex items-center justify-between border-b border-outline-dark pb-gutter-md mb-gutter-lg">
+        <div class="flex items-center gap-3">
+          <svg class="w-11 h-7 shrink-0" viewBox="0 0 64 38" fill="none" aria-hidden="true">
+            <path d="M3 21.5C6.8 15.6 10.6 13.4 14 12.5C16.5 7.5 21.5 5.5 25.5 6.2C23.5 8.5 22.8 10.6 23 12.2C28.5 13.5 32.5 16.5 35.5 17.6C30.5 17.8 26 15.6 20.5 15.4C15.2 15.2 11.2 17.6 9.2 21.2C11.2 24.4 14 26.2 16.8 26.8C18.2 23.8 21.2 21.8 25 22.2C23.4 23.8 22.6 25.6 22.8 27.2C27.5 26.4 31.8 22.4 36.2 16.8C41.2 10.4 47.5 8.2 55.5 10.2C48.2 10.8 43.2 14.5 38.6 20.6C33.4 27.5 26.8 31.2 18.5 31.2C11.2 31.2 5.8 27.4 3 21.5Z" fill="#FFFFFF"></path>
+            <path d="M25 32.2C33.5 31.6 39.2 26.2 44.5 20.4C48.8 15.6 53.5 13.6 59.5 14.4C54.2 15.2 50.2 18.2 46.2 22.8C40.8 29 34.2 33.2 25 32.2Z" fill="#38A6B5"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-display text-brand-title tracking-widest uppercase leading-none">OCEANTRADE</span>
+            <span class="font-brand brand-sub-vi uppercase text-text-light-muted mt-0.5">THƯƠNG MẠI THỦY HẢI SẢN &amp; THỰC PHẨM ĐÔNG LẠNH</span>
+          </div>
+        </div>
+        <button type="button" id="mobile-menu-close" aria-label="Close menu" class="w-10 h-10 inline-flex items-center justify-center rounded-xs border border-outline-dark">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+
+      <nav class="flex flex-col gap-gutter-md" aria-label="Mobile Navigation">
+        <a href="../oceantrade-homepage/OceanTradeHomepage.html" class="mobile-nav-link font-headline text-title-lg py-1 border-b border-outline-dark" data-i18n="nav_home">Home</a>
+        <a href="../oceantrade-about/OceanTradeAbout.html" class="mobile-nav-link font-headline text-title-lg py-1 border-b border-outline-dark" data-i18n="nav_about">About Us</a>
+        <a href="../oceantrade-products/OceanTradeProducts.html" class="mobile-nav-link font-headline text-title-lg py-1 border-b border-outline-dark" data-i18n="nav_products">Products — Seafood &amp; Frozen Food</a>
+        <a href="../oceantrade-trade/OceanTradeTrade.html" class="mobile-nav-link font-headline text-title-lg py-1 border-b border-outline-dark" data-i18n="nav_trade">Import &amp; Export</a>
+        <a href="../oceantrade-quality/OceanTradeQuality.html" class="mobile-nav-link font-headline text-title-lg py-1 border-b border-outline-dark" data-i18n="nav_quality">Quality</a>
+        <a href="../oceantrade-news/OceanTradeNews.html" class="mobile-nav-link font-headline text-title-lg text-accent-aqua py-1 border-b border-outline-dark" data-i18n="nav_news">News &amp; Insights</a>
+        <a href="../oceantrade-contact/OceanTradeContact.html" class="mobile-nav-link font-headline text-title-lg py-1 border-b border-outline-dark" data-i18n="nav_contact">Contact</a>
+      </nav>
+    </div>
+
+    <div class="pt-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" data-lang-btn="en" class="lang-btn flex-1 py-2.5 rounded-xs font-label text-label-md uppercase bg-accent-aqua text-on-accent-aqua">English (EN)</button>
+        <button type="button" data-lang-btn="vi" class="lang-btn flex-1 py-2.5 rounded-xs font-label text-label-md uppercase border border-outline-dark text-on-deep-navy">Tiếng Việt (VI)</button>
+      </div>
+      <button type="button" onclick="closeMobileMenu(); openQuoteModal();" class="w-full py-3.5 bg-pure-white text-deep-navy rounded-xs font-label text-label-md uppercase tracking-widest" data-i18n="cta_quote">Request a Quote</button>
+    </div>
+  </div>
+
+  <main id="top" class="min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- SECTION 01 – FLAGSHIP STRATEGIC TOPIC DOSSIER HERO (FULL-BLEED ARCHITECTURAL) -->
+    <section class="relative min-h-[600px] lg:min-h-[660px] flex flex-col justify-between bg-deep-navy text-on-deep-navy overflow-hidden pt-[108px] pb-section-sm">
+      <img id="topic-hero-img" src="https://lh3.googleusercontent.com/aida/ALJJyrA8UNahlIvcS0-UWeyxBSjJP8ZJd7zAMHJt4goj65tgn3ZT5rBFJQ0wFP8_8LrscTcNumGUnPsHPHTk3TV82L5Sr00m6WeX1_R7n6O9bMs4lJE-WCCV_7EHLCaZLnTuG0353ME4AYm17jYG8f_VgpwQEkXDX0RnygBN87MgI3V8kabVbTwt-716AtE8oMQTpflO4sr2L2C4QR-N9x2N66uQo11K6hYuF77FUVliCUwMGIJzx6el8mponVW-Tvw" alt="Fresh raw uncooked black tiger shrimp, white fish, and squid on crushed ice" class="absolute inset-0 w-full h-full object-cover object-center">
+      <div class="absolute inset-0 bg-gradient-to-r from-deep-navy/95 via-deep-navy/90 to-deep-navy/60 lg:via-deep-navy/85 lg:to-deep-navy/35"></div>
+
+      <div class="relative z-10 max-w-[1360px] w-full mx-auto px-gutter-md lg:px-gutter-xl my-auto py-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+          <div class="lg:col-span-8">
+            <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 font-label text-label-sm uppercase text-ice-blue/90 mb-gutter-md">
+              <a href="../oceantrade-homepage/OceanTradeHomepage.html" class="hover:text-white transition-colors duration-state-change" data-i18n="nav_home">Home</a>
+              <span aria-hidden="true">/</span>
+              <a href="../oceantrade-news/OceanTradeNews.html" class="hover:text-white transition-colors duration-state-change" data-i18n="nav_news">News &amp; Insights</a>
+              <span aria-hidden="true">/</span>
+              <span id="topic-breadcrumb" class="text-ice-blue">TOPIC 01</span>
+            </nav>
+
+            <span id="topic-eyebrow" class="block font-label text-label-md uppercase tracking-widest text-ice-blue mb-gutter-sm" data-design-text-token="label-md">
+              INDUSTRY DOSSIER — TOPIC 01
+            </span>
+
+            <h1 id="topic-title" class="font-display text-display-lg-mobile md:text-headline-lg lg:text-display-lg text-on-deep-navy text-balance mb-gutter-md" data-design-text-token="display-lg">
+              Seafood Industry
+            </h1>
+
+            <p id="topic-hero-desc" class="font-body text-body-lg text-ice-blue text-pretty max-w-2xl mb-gutter-xl" data-design-text-token="body-lg">
+              Strategic perspectives on seafood sourcing, species specifications, seasonal coordination, and international B2B trade standards.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a id="topic-division-cta" href="../oceantrade-products/OceanTradeProducts.html#seafood-division" class="btn-sweep btn-sweep-light inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-accent-aqua text-on-accent-aqua rounded-xs font-label text-label-md uppercase tracking-widest">
+                <span id="topic-division-cta-text">Explore Seafood Division</span>
+                <span class="material-symbols-outlined text-body-lg ml-2" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="../oceantrade-news/OceanTradeNews.html" class="btn-sweep btn-sweep-light inline-flex items-center justify-center px-gutter-lg py-gutter-md border border-on-deep-navy/60 text-on-deep-navy rounded-xs font-label text-label-md uppercase tracking-widest" data-i18n="back_news">
+                Back to News &amp; Insights
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 flex lg:justify-end">
+            <div class="bg-deep-navy/90 border border-outline-dark rounded-md p-gutter-lg w-full max-w-sm">
+              <span class="block font-label text-label-sm uppercase tracking-widest text-accent-aqua mb-gutter-xs" data-i18n="dossier_index_lbl">Strategic Focus</span>
+              <div class="flex items-baseline justify-between border-b border-outline-dark pb-gutter-sm mb-gutter-sm">
+                <span id="topic-focus-metric" class="font-headline text-title-lg text-on-deep-navy">Sourcing &amp; Specs</span>
+                <span id="topic-number" class="font-display text-headline-lg text-accent-aqua tabular-nums leading-none">01</span>
+              </div>
+              <p id="topic-focus-note" class="font-body text-body-md text-ice-blue">
+                Dedicated B2B overview covering product grading, cold-chain handling, and buyer alignment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02 – EXECUTIVE STRATEGIC OVERVIEW (7+5 ASYMMETRIC ARCHITECTURAL SPLIT) -->
+    <section class="bg-pure-white text-on-pure-white py-section-md lg:py-section-lg border-b border-outline">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left 7 Cols: Executive Thesis -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <span class="font-label text-label-md uppercase tracking-widest text-ocean-blue" data-design-text-token="label-md" data-i18n="exec_eyebrow">
+              Executive Overview
+            </span>
+            <h2 id="topic-exec-heading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance" data-design-text-token="headline-lg">
+              Why Disciplined Seafood Sourcing Defines Long-Term Commercial Reliability.
+            </h2>
+            <p id="topic-exec-p1" class="font-body text-body-lg text-text-dark/85 text-pretty max-w-2xl" data-design-text-token="body-lg">
+              International seafood buyers operate in a market shaped by seasonal harvests, diverse species presentations, and strict cold-chain expectations. Success requires more than sourcing product—it depends on aligning commercial specifications, packaging durability, and delivery schedules before cargo moves.
+            </p>
+            <p id="topic-exec-p2" class="font-body text-body-lg text-text-dark/85 text-pretty max-w-2xl" data-design-text-token="body-lg">
+              Through structured partner coordination, OCEANTRADE bridges regional seafood supply with wholesale, foodservice, and import distribution programs worldwide.
+            </p>
+          </div>
+
+          <!-- Right 5 Cols: 3-Pillar Strategic Scope Matrix -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md" id="topic-scope-cards">
+            <div class="bg-ice-blue text-on-ice-blue border border-outline rounded-md p-gutter-lg">
+              <div class="flex items-center justify-between mb-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-ocean-blue">PILLAR 01</span>
+                <span class="font-display text-title-lg text-ocean-blue tabular-nums">01</span>
+              </div>
+              <h3 class="font-title text-title-md text-deep-navy mb-1">Species &amp; Grade Precision</h3>
+              <p class="font-body text-body-md text-text-dark/85">Clear alignment on cut style, size count, and net-weight glazing before order confirmation.</p>
+            </div>
+            <div class="bg-warm-white text-on-warm-white border border-outline rounded-md p-gutter-lg">
+              <div class="flex items-center justify-between mb-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-ocean-blue">PILLAR 02</span>
+                <span class="font-display text-title-lg text-ocean-blue tabular-nums">02</span>
+              </div>
+              <h3 class="font-title text-title-md text-deep-navy mb-1">Seasonal Supply Planning</h3>
+              <p class="font-body text-body-md text-text-dark/85">Coordinating procurement calendars with harvest windows to keep inventory predictable.</p>
+            </div>
+            <div class="bg-warm-white text-on-warm-white border border-outline rounded-md p-gutter-lg">
+              <div class="flex items-center justify-between mb-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-ocean-blue">PILLAR 03</span>
+                <span class="font-display text-title-lg text-ocean-blue tabular-nums">03</span>
+              </div>
+              <h3 class="font-title text-title-md text-deep-navy mb-1">Export-Ready Packaging</h3>
+              <p class="font-body text-body-md text-text-dark/85">Moisture-resistant cartons and destination-compliant labels built for reefer transit.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 – DARK ARCHITECTURAL DEEP-DIVE FRAMEWORK (DEEP NAVY) -->
+    <section class="bg-deep-navy text-on-deep-navy py-section-md lg:py-section-lg border-b border-outline-dark">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left 5 Cols: Editorial Visual -->
+          <div class="lg:col-span-5">
+            <div class="overflow-hidden rounded-md border border-outline-dark bg-ocean-blue/20">
+              <img id="topic-framework-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCOwp8pDIASlE0kWVBcn_zbukRYBAvlt-TyUsLbYtKw-EpMI6rmX9TAP9TLRjYOrmeNoxXV7Lsrg9ESi_Bq-VIrwcZcrJ5uRcgII8bfWjgGZDxbE0xjfhBvKFQOKotEG3cgc9L7AOF5o49NbjQrUMBo4SqNgzR17HS1GhXpW1cUYNjWBKiiS1eqHIygUHpOZUGCkXo9AVfgA5AxwRI2BuqoCTjiL3-TeH3DlrMYkK0Kqs9GhKBMgZj519DKqg" alt="Quality specialist inspecting raw uncooked white fish fillets and raw squid on crushed ice" class="w-full h-[320px] lg:h-[440px] object-cover object-center">
+            </div>
+          </div>
+
+          <!-- Right 7 Cols: 4 Commercial Principles -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div>
+              <span class="block font-label text-label-md uppercase tracking-widest text-accent-aqua mb-gutter-sm" data-i18n="framework_eyebrow">Commercial Framework</span>
+              <h2 id="topic-framework-heading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-deep-navy text-balance" data-design-text-token="headline-lg">
+                Key Standards Guiding Every Transaction
+              </h2>
+            </div>
+
+            <div id="topic-framework-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="border border-outline-dark rounded-md p-gutter-lg bg-deep-navy">
+                <span class="material-symbols-outlined text-accent-aqua text-headline-md-mobile mb-gutter-sm block" aria-hidden="true">fact_check</span>
+                <h3 class="font-title text-title-md text-on-deep-navy mb-1">Specification Sheets</h3>
+                <p class="font-body text-body-md text-ice-blue">Every order begins with documented species, trim, size, and pack terms.</p>
+              </div>
+              <div class="border border-outline-dark rounded-md p-gutter-lg bg-deep-navy">
+                <span class="material-symbols-outlined text-accent-aqua text-headline-md-mobile mb-gutter-sm block" aria-hidden="true">ac_unit</span>
+                <h3 class="font-title text-title-md text-on-deep-navy mb-1">Cold-Chain Discipline</h3>
+                <p class="font-body text-body-md text-ice-blue">Continuous frozen storage and reefer container temperature verification.</p>
+              </div>
+              <div class="border border-outline-dark rounded-md p-gutter-lg bg-deep-navy">
+                <span class="material-symbols-outlined text-accent-aqua text-headline-md-mobile mb-gutter-sm block" aria-hidden="true">description</span>
+                <h3 class="font-title text-title-md text-on-deep-navy mb-1">Document Alignment</h3>
+                <p class="font-body text-body-md text-ice-blue">Pre-sailing verification of packing lists, invoices, and origin paperwork.</p>
+              </div>
+              <div class="border border-outline-dark rounded-md p-gutter-lg bg-deep-navy">
+                <span class="material-symbols-outlined text-accent-aqua text-headline-md-mobile mb-gutter-sm block" aria-hidden="true">handshake</span>
+                <h3 class="font-title text-title-md text-on-deep-navy mb-1">Direct Partner Desk</h3>
+                <p class="font-body text-body-md text-ice-blue">Transparent communication from inquiry through destination port arrival.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 – CURATED TOPIC ARTICLES & CROSS-TOPIC NAVIGATION (WARM WHITE) -->
+    <section class="bg-warm-white text-on-warm-white py-section-md lg:py-section-lg border-b border-outline">
+      <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-gutter-xl">
+
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <span class="block font-label text-label-md uppercase text-ocean-blue mb-gutter-xs" data-i18n="curated_eyebrow">Curated Reading</span>
+            <h2 id="topic-articles-heading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance">
+              Articles in This Topic
+            </h2>
+          </div>
+          <a href="../oceantrade-news/OceanTradeNews.html" class="editorial-link font-label text-label-md uppercase text-deep-navy hover:text-ocean-blue transition-colors duration-state-change">
+            <span data-i18n="view_all_news">View All Articles</span>
+            <span class="material-symbols-outlined text-body-lg ml-1.5" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div id="topic-articles-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch mb-gutter-xl">
+          <!-- Populated dynamically per topic -->
+        </div>
+
+        <!-- Cross-Topic Navigation Bar -->
+        <div class="bg-pure-white border border-outline rounded-md p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <span class="block font-label text-label-sm uppercase text-ocean-blue mb-1" data-i18n="next_topic_eyebrow">Explore Next Strategic Topic</span>
+            <span id="next-topic-label" class="font-headline text-title-lg text-deep-navy">02 — Frozen Food</span>
+          </div>
+          <button id="next-topic-btn" type="button" onclick="loadTopic(&#39;frozen&#39;); window.scrollTo({top:0,behavior:&#39;smooth&#39;});" class="btn-sweep btn-sweep-ocean inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-deep-navy text-on-deep-navy rounded-xs font-label text-label-md uppercase tracking-widest">
+            <span data-i18n="next_topic_cta">Open Topic Dossier</span>
+            <span class="material-symbols-outlined text-body-lg ml-2" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 05 – FINAL CALL TO ACTION (EXACT HOMEPAGE CTA) -->
+    <section id="contact" class="relative py-section-md lg:py-section-lg bg-deep-navy text-on-deep-navy overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCn_tPR3F67TzXvUgYyRggPTf_si3mcu1gtci3Y2OUH6zpvped0gpQsDPxGSdcyIKtvd_s2Lwe-Y9y8vn1mgx0ROqm9zXqe9UDwr34c_1-nBPo_-yKi26H4YulOoiGyCH1tX6-2eUMWavj6S4Uv0ZBlEoVBuzeM5yKUgvnxHM6kBOvCHlwlRnKJIhuKcYXqhgLcPzL14qKyw3aYBQgSyuSelrh57jlUnlOU8G-3JYCbxp_CNB0ciwfl8hE" alt="Container cargo vessel on the right sailing toward a sunlit ocean horizon" class="absolute inset-0 w-full h-full object-cover object-center">
+      <div class="absolute inset-0 bg-gradient-to-r from-deep-navy/95 via-deep-navy/90 to-deep-navy/75 lg:via-deep-navy/75 lg:to-deep-navy/20"></div>
+
+      <div class="relative z-10 max-w-[1360px] mx-auto px-gutter-md lg:px-gutter-xl">
+        <div class="max-w-[640px]">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-deep-navy text-balance mb-gutter-md" data-design-text-token="headline-lg" data-i18n="cta_heading">
+            Let&#39;s Build a Reliable<br>Trading Partnership.
+          </h2>
+          <p class="font-body text-body-lg text-on-deep-navy/95 text-pretty mb-gutter-xl" data-design-text-token="body-lg" data-i18n="cta_desc">
+            Looking for quality seafood and frozen food products, or a dependable trading partner? Let&#39;s start a conversation.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <button type="button" onclick="openQuoteModal()" class="btn-sweep btn-sweep-light inline-flex items-center justify-center px-gutter-lg py-gutter-md bg-accent-aqua text-on-accent-aqua rounded-xs font-label text-label-md uppercase tracking-widest" data-i18n="cta_quote">
+              Request a Quote
+            </button>
+            <a href="../oceantrade-contact/OceanTradeContact.html" class="btn-sweep btn-sweep-light inline-flex items-center justify-center px-gutter-lg py-gutter-md border border-on-deep-navy/60 text-on-deep-navy rounded-xs font-label text-label-md uppercase tracking-widest" data-i18n="cta_contact">
+              Contact Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (SHARED SHELL) -->
+  <footer class="bg-deep-navy text-on-deep-navy border-t border-outline-dark">
+    <div class="max-w-[1360px] mx-auto px-gutter-md lg:px-gutter-xl py-section-sm lg:py-section-md">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl">
+
+        <div class="lg:col-span-4">
+          <a href="../oceantrade-homepage/OceanTradeHomepage.html" class="flex items-center gap-3 mb-gutter-md">
+            <svg class="w-12 h-8 shrink-0" viewBox="0 0 64 38" fill="none" aria-hidden="true">
+              <path d="M3 21.5C6.8 15.6 10.6 13.4 14 12.5C16.5 7.5 21.5 5.5 25.5 6.2C23.5 8.5 22.8 10.6 23 12.2C28.5 13.5 32.5 16.5 35.5 17.6C30.5 17.8 26 15.6 20.5 15.4C15.2 15.2 11.2 17.6 9.2 21.2C11.2 24.4 14 26.2 16.8 26.8C18.2 23.8 21.2 21.8 25 22.2C23.4 23.8 22.6 25.6 22.8 27.2C27.5 26.4 31.8 22.4 36.2 16.8C41.2 10.4 47.5 8.2 55.5 10.2C48.2 10.8 43.2 14.5 38.6 20.6C33.4 27.5 26.8 31.2 18.5 31.2C11.2 31.2 5.8 27.4 3 21.5Z" fill="#FFFFFF"></path>
+              <path d="M25 32.2C33.5 31.6 39.2 26.2 44.5 20.4C48.8 15.6 53.5 13.6 59.5 14.4C54.2 15.2 50.2 18.2 46.2 22.8C40.8 29 34.2 33.2 25 32.2Z" fill="#38A6B5"></path>
+            </svg>
+            <div class="flex flex-col">
+              <span class="font-display text-brand-title tracking-widest uppercase leading-none">OCEANTRADE</span>
+              <span class="font-brand brand-sub-vi uppercase text-text-light-muted mt-0.5">THƯƠNG MẠI THỦY HẢI SẢN &amp; THỰC PHẨM ĐÔNG LẠNH</span>
+              <span class="font-brand brand-sub-en uppercase text-text-light-muted opacity-80">SEAFOOD &amp; FROZEN FOOD TRADING</span>
+            </div>
+          </a>
+          <p class="font-body text-body-md text-text-light-muted max-w-sm" data-i18n="footer_desc">
+            Connecting Quality Products. Building Global Partnerships. International B2B trading in seafood and frozen food.
+          </p>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="font-label text-label-md uppercase text-accent-aqua mb-gutter-md" data-i18n="footer_links_title">Quick Links</h3>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-text-light-muted">
+            <li><a href="../oceantrade-homepage/OceanTradeHomepage.html" class="hover:text-on-deep-navy transition-colors duration-state-change" data-i18n="nav_home">Home</a></li>
+            <li><a href="../oceantrade-about/OceanTradeAbout.html" class="hover:text-on-deep-navy transition-colors duration-state-change" data-i18n="nav_about">About Us</a></li>
+            <li><a href="../oceantrade-trade/OceanTradeTrade.html" class="hover:text-on-deep-navy transition-colors duration-state-change" data-i18n="nav_trade">Import &amp; Export</a></li>
+            <li><a href="../oceantrade-quality/OceanTradeQuality.html" class="hover:text-on-deep-navy transition-colors duration-state-change" data-i18n="nav_quality">Quality</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="font-label text-label-md uppercase text-accent-aqua mb-gutter-md" data-i18n="footer_products_title">Our Products</h3>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-text-light-muted">
+            <li><a href="../oceantrade-products/OceanTradeProducts.html#seafood-division" class="hover:text-on-deep-navy transition-colors duration-state-change" data-i18n="nav_seafood">Seafood</a></li>
+            <li><a href="../oceantrade-products/OceanTradeProducts.html#frozen-division" class="hover:text-on-deep-navy transition-colors duration-state-change" data-i18n="nav_frozen">Frozen Food</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="font-label text-label-md uppercase text-accent-aqua mb-gutter-md" data-i18n="footer_info_title">Business Info</h3>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-text-light-muted">
+            <li>trade@oceantrade-global.com</li>
+            <li>+84 28 3824 0000</li>
+            <li data-i18n="footer_address">District 1, Ho Chi Minh City, Vietnam</li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="font-label text-label-md uppercase text-accent-aqua mb-gutter-md" data-i18n="footer_inquiry_title">Business Inquiry</h3>
+          <p class="font-body text-body-md text-text-light-muted mb-gutter-md" data-i18n="footer_inquiry_desc">
+            Send us your product specifications or import/export inquiry.
+          </p>
+          <button type="button" onclick="openQuoteModal()" class="editorial-link font-label text-label-md uppercase text-on-deep-navy hover:text-accent-aqua" data-i18n="cta_quote">
+            Request a Quote
+          </button>
+        </div>
+
+      </div>
+
+      <div class="mt-gutter-xl pt-gutter-lg border-t border-outline-dark flex flex-col sm:flex-row items-center justify-between gap-gutter-md font-body text-body-md text-text-light-muted">
+        <p data-i18n="footer_copy">© 2026 OCEANTRADE. All rights reserved.</p>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#top" class="hover:text-on-deep-navy transition-colors duration-state-change" data-i18n="footer_privacy">Privacy Policy</a>
+          <a href="#top" class="hover:text-on-deep-navy transition-colors duration-state-change" data-i18n="footer_terms">Terms of Service</a>
+          <div class="flex items-center gap-2 border-l border-outline-dark pl-gutter-md">
+            <button type="button" data-lang-btn="vi" class="lang-btn font-label text-label-sm uppercase hover:text-on-deep-navy">VI</button>
+            <span>/</span>
+            <button type="button" data-lang-btn="en" class="lang-btn font-label text-label-sm uppercase text-accent-aqua">EN</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PAGE TOP BUTTON -->
+  <button type="button" id="page-top-btn" aria-label="Back to top" class="fixed bottom-4 right-4 md:bottom-6 md:right-6 z-40 w-9 h-9 md:w-11 md:h-11 inline-flex items-center justify-center rounded-xs bg-deep-navy/90 backdrop-blur-sm border border-outline-dark text-on-deep-navy shadow-lg opacity-0 translate-y-3 pointer-events-none transition-all duration-300 hover:bg-accent-aqua hover:text-on-accent-aqua hover:border-accent-aqua">
+    <span class="material-symbols-outlined text-[18px] md:text-[20px]" aria-hidden="true">arrow_upward</span>
+  </button>
+
+
+  <!-- B2B REQUEST A QUOTE MODAL -->
+  <div id="quote-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-deep-navy/80 p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="quote-modal-title">
+    <div class="bg-pure-white text-text-dark w-full max-w-lg rounded-md border border-outline p-gutter-xl relative">
+      <div class="flex items-start justify-between mb-gutter-lg">
+        <div>
+          <span class="font-label text-label-sm uppercase text-ocean-blue block mb-1" data-i18n="modal_eyebrow">B2B Trade Inquiry</span>
+          <h3 id="quote-modal-title" class="font-headline text-title-lg text-deep-navy" data-i18n="cta_quote">Request a Quote</h3>
+        </div>
+        <button type="button" onclick="closeQuoteModal()" aria-label="Close modal" class="w-9 h-9 inline-flex items-center justify-center rounded-xs border border-outline hover:bg-ice-blue">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+
+      <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="flex flex-col gap-gutter-md">
+        <div>
+          <label class="block font-label text-label-sm uppercase text-text-dark mb-1" for="q-company" data-i18n="modal_company">Company Name</label>
+          <input id="q-company" type="text" required placeholder="e.g. Pacific Seafood Distribution Ltd." class="w-full rounded-xs border-outline bg-warm-white text-body-md px-3 py-2 focus:border-ocean-blue focus:ring-ocean-blue">
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div>
+            <label class="block font-label text-label-sm uppercase text-text-dark mb-1" for="q-email" data-i18n="modal_email">Business Email</label>
+            <input id="q-email" type="email" required placeholder="procurement@company.com" class="w-full rounded-xs border-outline bg-warm-white text-body-md px-3 py-2 focus:border-ocean-blue focus:ring-ocean-blue">
+          </div>
+          <div>
+            <label class="block font-label text-label-sm uppercase text-text-dark mb-1" for="q-division" data-i18n="modal_division">Division</label>
+            <select id="q-division" class="w-full rounded-xs border-outline bg-warm-white text-body-md px-3 py-2 focus:border-ocean-blue focus:ring-ocean-blue">
+              <option value="Seafood Trading">Seafood Trading</option>
+              <option value="Frozen Food Trading">Frozen Food Trading</option>
+              <option value="Import &amp; Export">Import &amp; Export</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block font-label text-label-sm uppercase text-text-dark mb-1" for="q-notes" data-i18n="modal_notes">Product Specifications &amp; Requirements</label>
+          <textarea id="q-notes" rows="3" required placeholder="Product line, sizing, glazing, packaging, and destination port..." class="w-full rounded-xs border-outline bg-warm-white text-body-md px-3 py-2 focus:border-ocean-blue focus:ring-ocean-blue"></textarea>
+        </div>
+        <div id="quote-feedback" class="hidden rounded-xs bg-ice-blue border border-ocean-blue/30 px-3 py-2 font-body text-body-md text-deep-navy" data-i18n="modal_thanks">
+          Thank you. Your commercial inquiry has been recorded for our trading desk.
+        </div>
+        <div class="flex items-center justify-end gap-gutter-sm pt-2">
+          <button type="button" onclick="closeQuoteModal()" class="px-4 py-2.5 rounded-xs border border-outline font-label text-label-md uppercase text-text-dark hover:bg-warm-white" data-i18n="modal_cancel">Cancel</button>
+          <button type="submit" class="px-6 py-2.5 rounded-xs bg-deep-navy text-on-deep-navy font-label text-label-md uppercase tracking-widest hover:bg-ocean-blue transition-colors duration-state-change" data-i18n="modal_submit">Send Inquiry</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- INTERACTION & BILINGUAL SCRIPT -->
+  <script data-stitch-original-script="bd2aa0508f3b54db===../../images/news_topic_seafood.jpg|||ff9b5c2971de5cf5===../../images/news_art_06_specs.jpg|||ea6c71ea0eb0f90d===../../images/news_art_01_sourcing.jpg|||ff9b5c2971de5cf5===../../images/news_art_06_specs.jpg|||43317b21d5957261===../../images/news_topic_frozen.jpg|||7204cbcb978cffac===../../images/news_art_02_frozen.jpg|||7204cbcb978cffac===../../images/news_art_02_frozen.jpg|||f7b28d74bdf131ad===../../images/news_art_07_cold_chain.jpg|||681fee360c19d90a===../../images/news_topic_trade.jpg|||8d7aed522d7a36e6===../../images/trade_export_outbound.jpg|||66513434f8c283e6===../../images/news_art_03_import_export.jpg|||c63e16fff1ed4b68===../../images/news_art_08_documentation.jpg|||0f5b9eb92930876b===../../images/news_topic_trends.jpg|||f456134eabf530ed===../../images/news_featured_global_trade.jpg|||04df9f71a0666832===../../images/news_art_04_market_trends.jpg|||f456134eabf530ed===../../images/news_featured_global_trade.jpg">
+    // Sticky Header scroll transition
+    var header = document.getElementById('site-header');
+    function updateHeaderState() {
+      if (window.scrollY > 40) {
+        header.classList.remove('bg-transparent', 'text-on-deep-navy');
+        header.classList.add('bg-pure-white', 'text-deep-navy', 'shadow-sm', 'border-b', 'border-outline');
+        header.querySelectorAll('.logo-primary-fill').forEach(function (el) {
+          el.setAttribute('fill', '#092C45');
+        });
+      } else {
+        header.classList.add('bg-transparent', 'text-on-deep-navy');
+        header.classList.remove('bg-pure-white', 'text-deep-navy', 'shadow-sm', 'border-b', 'border-outline');
+        header.querySelectorAll('.logo-primary-fill').forEach(function (el) {
+          el.setAttribute('fill', '#FFFFFF');
+        });
+      }
+    }
+    window.addEventListener('scroll', updateHeaderState, { passive: true });
+    updateHeaderState();
+
+    // Mobile drawer
+    var mobileDrawer = document.getElementById('mobile-drawer');
+    var mobileOpenBtn = document.getElementById('mobile-menu-open');
+    var mobileCloseBtn = document.getElementById('mobile-menu-close');
+    function openMobileMenu() {
+      mobileDrawer.classList.remove('hidden');
+      mobileDrawer.setAttribute('aria-hidden', 'false');
+    }
+    function closeMobileMenu() {
+      mobileDrawer.classList.add('hidden');
+      mobileDrawer.setAttribute('aria-hidden', 'true');
+    }
+    mobileOpenBtn.addEventListener('click', openMobileMenu);
+    mobileCloseBtn.addEventListener('click', closeMobileMenu);
+    document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Quote Modal
+    var quoteModal = document.getElementById('quote-modal');
+    var quoteFeedback = document.getElementById('quote-feedback');
+    function openQuoteModal() {
+      quoteModal.classList.remove('hidden');
+      quoteModal.classList.add('flex');
+      quoteFeedback.classList.add('hidden');
+    }
+    function closeQuoteModal() {
+      quoteModal.classList.add('hidden');
+      quoteModal.classList.remove('flex');
+    }
+    function handleQuoteSubmit(e) {
+      e.preventDefault();
+      quoteFeedback.classList.remove('hidden');
+      setTimeout(function () { e.target.reset(); }, 300);
+    }
+    quoteModal.addEventListener('click', function (e) {
+      if (e.target === quoteModal) closeQuoteModal();
+    });
+
+    // =========================================================================
+    // REUSABLE TOPIC TEMPLATE DATA REGISTRY
+    // To add or update any topic, simply duplicate an entry below and swap:
+    //   1. Images: heroImg, frameworkImg, and articles[].img
+    //   2. Links:  ctaHref, nextSlug, and articles[].id
+    //   3. Copy:   en { ... } and vi { ... }
+    // =========================================================================
+    var topicsData = {
+      seafood: {
+        num: '01',
+        heroImg: 'https://lh3.googleusercontent.com/aida/ALJJyrA8UNahlIvcS0-UWeyxBSjJP8ZJd7zAMHJt4goj65tgn3ZT5rBFJQ0wFP8_8LrscTcNumGUnPsHPHTk3TV82L5Sr00m6WeX1_R7n6O9bMs4lJE-WCCV_7EHLCaZLnTuG0353ME4AYm17jYG8f_VgpwQEkXDX0RnygBN87MgI3V8kabVbTwt-716AtE8oMQTpflO4sr2L2C4QR-N9x2N66uQo11K6hYuF77FUVliCUwMGIJzx6el8mponVW-Tvw',
+        frameworkImg: 'https://lh3.googleusercontent.com/aida/ALJJyrCOwp8pDIASlE0kWVBcn_zbukRYBAvlt-TyUsLbYtKw-EpMI6rmX9TAP9TLRjYOrmeNoxXV7Lsrg9ESi_Bq-VIrwcZcrJ5uRcgII8bfWjgGZDxbE0xjfhBvKFQOKotEG3cgc9L7AOF5o49NbjQrUMBo4SqNgzR17HS1GhXpW1cUYNjWBKiiS1eqHIygUHpOZUGCkXo9AVfgA5AxwRI2BuqoCTjiL3-TeH3DlrMYkK0Kqs9GhKBMgZj519DKqg',
+        ctaHref: '../oceantrade-products/OceanTradeProducts.html#seafood-division',
+        nextSlug: 'frozen',
+        articles: [
+          { id: 'art1', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCZIi5OonQZBmiHEcyMfbNc8ZcytIR7snH11DsYVVpkc09Z1l-sGZlJdaxPmf_VaKuS1L_R1tn8eR9fPSK2TZSABXJYZlUYUbm6jMGE7JydLbBQ4l7ruRBimnuxfsP8UIYmO1Clkx2R3LZlkxvFH6wnauNafu6vd64546p4YSk3FjD9SnZZXnR9vxChDVoJ91ecmK_fsacFw8NZlI1Jvc_qjKmtN2y-eMZajW_jQ-qRwy3GuLiYOJ4SQMfz3_jIRA', dateEn: 'Oct 2026', dateVi: 'Tháng 10/2026', catEn: 'SEAFOOD INSIGHTS', catVi: 'THỦY HẢI SẢN', titleEn: 'Key Factors to Consider When Sourcing Seafood Products.', titleVi: 'Những yếu tố cốt lõi cần lưu ý khi tìm nguồn cung thủy hải sản.', descEn: 'An overview of product specifications, sourcing considerations, and important factors in seafood trading.', descVi: 'Tổng quan về quy cách sản phẩm, tiêu chí nguồn hàng và các yếu tố quan trọng trong giao dịch thủy hải sản.' },
+          { id: 'art6', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCOwp8pDIASlE0kWVBcn_zbukRYBAvlt-TyUsLbYtKw-EpMI6rmX9TAP9TLRjYOrmeNoxXV7Lsrg9ESi_Bq-VIrwcZcrJ5uRcgII8bfWjgGZDxbE0xjfhBvKFQOKotEG3cgc9L7AOF5o49NbjQrUMBo4SqNgzR17HS1GhXpW1cUYNjWBKiiS1eqHIygUHpOZUGCkXo9AVfgA5AxwRI2BuqoCTjiL3-TeH3DlrMYkK0Kqs9GhKBMgZj519DKqg', dateEn: 'Aug 2026', dateVi: 'Tháng 08/2026', catEn: 'SEAFOOD INSIGHTS', catVi: 'THỦY HẢI SẢN', titleEn: 'Why Product Specifications Matter in Seafood Trading.', titleVi: 'Tại sao quy cách sản phẩm đóng vai trò then chốt trong thương mại thủy sản.', descEn: 'Understanding product type, size, grade, origin, packaging, and other important trading specifications.', descVi: 'Hiểu rõ chủng loại, kích cỡ, phân hạng, xuất xứ, đóng gói và các thông số giao dịch quan trọng.' }
+        ],
+        en: {
+          breadcrumb: 'TOPIC 01',
+          eyebrow: 'INDUSTRY DOSSIER — TOPIC 01',
+          title: 'Seafood Industry',
+          heroDesc: 'Strategic perspectives on seafood sourcing, species specifications, seasonal coordination, and international B2B trade standards.',
+          ctaText: 'Explore Seafood Division',
+          focusMetric: 'Sourcing & Specs',
+          focusNote: 'Dedicated B2B overview covering product grading, cold-chain handling, and buyer alignment.',
+          execHeading: 'Why Disciplined Seafood Sourcing Defines Long-Term Commercial Reliability.',
+          execP1: 'International seafood buyers operate in a market shaped by seasonal harvests, diverse species presentations, and strict cold-chain expectations. Success requires more than sourcing product—it depends on aligning commercial specifications, packaging durability, and delivery schedules before cargo moves.',
+          execP2: 'Through structured partner coordination, OCEANTRADE bridges regional seafood supply with wholesale, foodservice, and import distribution programs worldwide.',
+          pillars: [
+            { tag: 'PILLAR 01', title: 'Species & Grade Precision', desc: 'Clear alignment on cut style, size count, and net-weight glazing before order confirmation.' },
+            { tag: 'PILLAR 02', title: 'Seasonal Supply Planning', desc: 'Coordinating procurement calendars with harvest windows to keep inventory predictable.' },
+            { tag: 'PILLAR 03', title: 'Export-Ready Packaging', desc: 'Moisture-resistant cartons and destination-compliant labels built for reefer transit.' }
+          ],
+          frameworkHeading: 'Key Standards Guiding Every Seafood Transaction',
+          frameworkCards: [
+            { icon: 'fact_check', title: 'Specification Sheets', desc: 'Every order begins with documented species, trim, size, and pack terms.' },
+            { icon: 'ac_unit', title: 'Cold-Chain Discipline', desc: 'Continuous frozen storage and reefer container temperature verification.' },
+            { icon: 'description', title: 'Document Alignment', desc: 'Pre-sailing verification of packing lists, invoices, and origin paperwork.' },
+            { icon: 'handshake', title: 'Direct Partner Desk', desc: 'Transparent communication from inquiry through destination port arrival.' }
+          ],
+          articlesHeading: 'Articles in Seafood Industry',
+          nextLabel: '02 — Frozen Food'
+        },
+        vi: {
+          breadcrumb: 'CHỦ ĐỀ 01',
+          eyebrow: 'HỒ SƠ CHUYÊN NGÀNH — CHỦ ĐỀ 01',
+          title: 'Ngành Thủy hải sản',
+          heroDesc: 'Góc nhìn chiến lược về tìm nguồn cung thủy hải sản, quy cách chủng loại, điều phối mùa vụ và chuẩn mực thương mại B2B quốc tế.',
+          ctaText: 'Xem Danh mục Thủy hải sản',
+          focusMetric: 'Nguồn cung & Quy cách',
+          focusNote: 'Tổng quan chuyên sâu B2B về phân hạng sản phẩm, chuỗi lạnh và đồng bộ yêu cầu đối tác.',
+          execHeading: 'Tại sao sự chỉn chu trong nguồn cung thủy hải sản quyết định độ tin cậy dài hạn.',
+          execP1: 'Các đối tác nhập khẩu thủy hải sản hoạt động trong thị trường chịu tác động bởi mùa vụ, đa dạng quy cách sơ chế và yêu cầu khắt khe về chuỗi lạnh. Thành công đòi hỏi sự thống nhất chặt chẽ về thông số kỹ thuật, bao bì và lịch giao nhận trước khi xuất hàng.',
+          execP2: 'Thông qua phối hợp bài bản, OCEANTRADE kết nối nguồn thủy hải sản chất lượng với các kênh phân phối bán sỉ và dịch vụ ẩm thực toàn cầu.',
+          pillars: [
+            { tag: 'TRỤ CỘT 01', title: 'Chuẩn xác Chủng loại & Cỡ', desc: 'Thống nhất quy cách cắt, dải kích cỡ và tỷ lệ mạ băng trước khi chốt đơn.' },
+            { tag: 'TRỤ CỘT 02', title: 'Kế hoạch theo Mùa vụ', desc: 'Điều phối lịch đặt hàng bám sát chu kỳ thu hoạch để giữ nguồn cung ổn định.' },
+            { tag: 'TRỤ CỘT 03', title: 'Bao bì Chuẩn Xuất khẩu', desc: 'Thùng carton chống ẩm và nhãn mác đúng chuẩn vận tải container lạnh.' }
+          ],
+          frameworkHeading: 'Chuẩn mực Cốt lõi trong Từng Giao dịch Thủy hải sản',
+          frameworkCards: [
+            { icon: 'fact_check', title: 'Bảng Quy cách Chi tiết', desc: 'Mỗi đơn hàng đều có hồ sơ rõ ràng về loài, dạng cắt, cỡ và đóng gói.' },
+            { icon: 'ac_unit', title: 'Kỷ luật Chuỗi lạnh', desc: 'Kiểm soát nhiệt độ xuyên suốt từ kho lạnh đến container vận chuyển.' },
+            { icon: 'description', title: 'Đồng bộ Chứng từ', desc: 'Đối chiếu phiếu đóng gói, hóa đơn và giấy tờ xuất xứ trước ngày tàu chạy.' },
+            { icon: 'handshake', title: 'Đầu mối Trực tiếp', desc: 'Trao đổi minh bạch từ lúc báo giá đến khi hàng cập cảng đích.' }
+          ],
+          articlesHeading: 'Bài viết thuộc Chủ đề Thủy hải sản',
+          nextLabel: '02 — Thực phẩm Đông lạnh'
+        }
+      },
+      frozen: {
+        num: '02',
+        heroImg: 'https://lh3.googleusercontent.com/aida/ALJJyrAiiQpGa5T4f5hiYJ39flTReQtxpIsBWL0wRs5gJcMozcUDrTYT-zgAOGWP5u6w-7tF9-zH8YX8BI7qumJbCy5xg3SeJYwKsZQ003L30qKpAw7gw6Kxu9xhQynE9EXiuuunk1gMlUMh_k60NBEfOHkkist4cgkqpegt8rRW2Yv7iPfwxR4Heg2fiNvtPmOUWWNhI-9nqtBqYF25vjZUcOSruX8hr32FX2QR1hVeL9a2K450CLNV_J-cgGs5mA',
+        frameworkImg: 'https://lh3.googleusercontent.com/aida/ALJJyrB6tKFfH20zrsOBB-j2RpGru0AzyeUHlugTWHZzoRbd9PxflqLlQZ3iYhhSyGqmQ-bdagX2uH_JdhiZr2tLm0YBDMujQCD55-OT09B3B385jZrZ7blhNMWTzr-fdpOWBuPfBhthTsoC7dj0X9GvVK7hcjxm3VnwnxXPXP002ZvhNE7jmrDMkHP12V4hZG1oE0yYMMT53sW-VLWe5CQExfHdxSOCvE2HIRxsj85iiEDzbWnJ0D1E9UaXv-yctoc',
+        ctaHref: '../oceantrade-products/OceanTradeProducts.html#frozen-division',
+        nextSlug: 'trade',
+        articles: [
+          { id: 'art2', img: 'https://lh3.googleusercontent.com/aida/ALJJyrB6tKFfH20zrsOBB-j2RpGru0AzyeUHlugTWHZzoRbd9PxflqLlQZ3iYhhSyGqmQ-bdagX2uH_JdhiZr2tLm0YBDMujQCD55-OT09B3B385jZrZ7blhNMWTzr-fdpOWBuPfBhthTsoC7dj0X9GvVK7hcjxm3VnwnxXPXP002ZvhNE7jmrDMkHP12V4hZG1oE0yYMMT53sW-VLWe5CQExfHdxSOCvE2HIRxsj85iiEDzbWnJ0D1E9UaXv-yctoc', dateEn: 'Oct 2026', dateVi: 'Tháng 10/2026', catEn: 'FROZEN FOOD', catVi: 'THỰC PHẨM ĐÔNG LẠNH', titleEn: 'Understanding Frozen Food Products and Their Trading Requirements.', titleVi: 'Hiểu về thực phẩm đông lạnh và các yêu cầu trong giao dịch thương mại.', descEn: 'Explore the product characteristics, packaging considerations, and specifications relevant to frozen food trading.', descVi: 'Khám phá đặc tính sản phẩm, quy cách đóng gói và các thông số kỹ thuật đối với thực phẩm đông lạnh.' },
+          { id: 'art7', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBr5YXs4ADU11P4XrgubRqg74nnWS0Yw7HF5SGZebssyOrS3hMou1ScspC72jUh8_tkfNdISoqsNEBEjYredmxWqXz5IO5Ko4IMuSSkShNJ7i06ZxIkWmu9HPgwv_EM5RnxFWdAomEXtv8Sm5PkfxLd4Vmku2j2LTkad8n_NjI-2OgpVE9F8RyEhiA4B5XF6kHOyUodAh46zDeMucDVcsgahX_u0AA6LxfFNpmXBUvlpnu1LIB3TjBsC3vfZuFYXZ5R', dateEn: 'Jul 2026', dateVi: 'Tháng 07/2026', catEn: 'FROZEN FOOD', catVi: 'THỰC PHẨM ĐÔNG LẠNH', titleEn: 'Cold-Chain Packaging Standards for Long-Distance Frozen Shipments.', titleVi: 'Tiêu chuẩn đóng gói chuỗi lạnh cho lô hàng đông lạnh đường dài.', descEn: 'How carton durability, inner liners, and glazing consistency protect frozen food quality during maritime transit.', descVi: 'Cách quy cách thùng carton, túi lót và độ đồng đều lớp mạ băng bảo vệ chất lượng thực phẩm khi vận chuyển.' }
+        ],
+        en: {
+          breadcrumb: 'TOPIC 02',
+          eyebrow: 'INDUSTRY DOSSIER — TOPIC 02',
+          title: 'Frozen Food',
+          heroDesc: 'In-depth guidance on frozen meat, poultry, and processed food specifications, carton durability, and cold-chain trading continuity.',
+          ctaText: 'Explore Frozen Food Division',
+          focusMetric: 'Cold-Chain & Pack',
+          focusNote: 'Focused on IQF/block formats, protective packaging, and stable B2B distribution.',
+          execHeading: 'Protecting Product Integrity Across Every Mile of Frozen Food Trade.',
+          execP1: 'Frozen food trading demands precision in freezing formats, moisture-resistant packaging, and storage discipline. Whether supplying wholesale distributors or foodservice operators, consistent carton weights and clean inner sealing protect product quality from warehouse to kitchen.',
+          execP2: 'OCEANTRADE coordinates import and export frozen food programs tailored to commercial volume and destination market requirements.',
+          pillars: [
+            { tag: 'PILLAR 01', title: 'IQF & Block Formats', desc: 'Matching portion-ready IQF and bulk block packs to buyer workflows.' },
+            { tag: 'PILLAR 02', title: 'Carton & Liner Strength', desc: 'Multi-ply corrugated cartons engineered for sub-zero stacking stability.' },
+            { tag: 'PILLAR 03', title: 'Temperature Continuity', desc: 'Verified pre-cooling and reefer setpoints throughout transit.' }
+          ],
+          frameworkHeading: 'Core Standards for Frozen Food Coordination',
+          frameworkCards: [
+            { icon: 'inventory_2', title: 'Packaging Specs', desc: 'Uniform inner bag weights and durable export master cartons.' },
+            { icon: 'thermostat', title: 'Sub-Zero Discipline', desc: 'Consistent cold-storage handling from loading dock to destination.' },
+            { icon: 'qr_code_2', title: 'Clear Lot Marking', desc: 'Readable production dates and product codes on every carton.' },
+            { icon: 'local_shipping', title: 'Container Optimization', desc: 'Planned palletization and weight distribution for reefer freight.' }
+          ],
+          articlesHeading: 'Articles in Frozen Food',
+          nextLabel: '03 — International Trade'
+        },
+        vi: {
+          breadcrumb: 'CHỦ ĐỀ 02',
+          eyebrow: 'HỒ SƠ CHUYÊN NGÀNH — CHỦ ĐỀ 02',
+          title: 'Thực phẩm Đông lạnh',
+          heroDesc: 'Phân tích chuyên sâu về quy cách thịt, gia cầm và thực phẩm chế biến đông lạnh, độ bền bao bì và tính liên tục của chuỗi lạnh.',
+          ctaText: 'Xem Danh mục Đông lạnh',
+          focusMetric: 'Chuỗi lạnh & Bao bì',
+          focusNote: 'Tập trung vào quy cách IQF/đông block, đóng gói bảo vệ và phân phối B2B ổn định.',
+          execHeading: 'Bảo toàn Chất lượng Sản phẩm trên Mọi Chặng đường Thương mại Đông lạnh.',
+          execP1: 'Thương mại thực phẩm đông lạnh đòi hỏi độ chính xác cao về phương thức cấp đông, bao bì chống ẩm và kỷ luật nhiệt độ. Từ nhà phân phối sỉ đến bếp ăn công nghiệp, sự đồng đều về trọng lượng thùng và lớp niêm phong giúp giữ trọn chất lượng.',
+          execP2: 'OCEANTRADE điều phối các đơn hàng thực phẩm đông lạnh xuất nhập khẩu phù hợp với quy mô thương mại và tiêu chuẩn từng thị trường.',
+          pillars: [
+            { tag: 'TRỤ CỘT 01', title: 'Định dạng IQF & Block', desc: 'Lựa chọn cấp đông rời hoặc đông block sát với quy trình sử dụng.' },
+            { tag: 'TRỤ CỘT 02', title: 'Độ bền Thùng & Túi lót', desc: 'Thùng carton nhiều lớp chịu lực tốt trong môi trường kho âm sâu.' },
+            { tag: 'TRỤ CỘT 03', title: 'Nhiệt độ Liên tục', desc: 'Kiểm soát làm lạnh trước khi đóng hàng và nhiệt độ container lạnh.' }
+          ],
+          frameworkHeading: 'Chuẩn mực Điều phối Thực phẩm Đông lạnh',
+          frameworkCards: [
+            { icon: 'inventory_2', title: 'Quy cách Đóng gói', desc: 'Trọng lượng túi lẻ đồng đều và thùng carton xuất khẩu bền chắc.' },
+            { icon: 'thermostat', title: 'Kiểm soát Nhiệt độ', desc: 'Bảo quản lạnh xuyên suốt từ kho xuất đến cảng đích.' },
+            { icon: 'qr_code_2', title: 'Ký mã hiệu Rõ ràng', desc: 'Ngày sản xuất và mã lô in rõ nét trên từng thùng hàng.' },
+            { icon: 'local_shipping', title: 'Tối ưu Container', desc: 'Sắp xếp pallet và phân bổ tải trọng hợp lý cho vận tải lạnh.' }
+          ],
+          articlesHeading: 'Bài viết thuộc Chủ đề Thực phẩm Đông lạnh',
+          nextLabel: '03 — Thương mại Quốc tế'
+        }
+      },
+      trade: {
+        num: '03',
+        heroImg: 'https://lh3.googleusercontent.com/aida/ALJJyrDVwIraD-aqWFIvbf5-AAZ1YYSdvo5AgtIUsMi4dTjAaxxaPL-7ih5C51404F_CkGxPpX-fmtwHDPm5yzmXM3Az8QbIVCXrOO0ict9CQRWhSS2exwYux6OT_Zu8o29cUPm33Nc3cvDomtA3sflx4uj4R5oVvH1ua5eJq99v96ghutBzBIGD4WvV_ZBVZjrTk7ohKE3y8FUIs76FzPME8lVP6HN2Plwsa4-iY1XzrYy2oFeolchq5b76M9A',
+        frameworkImg: 'https://lh3.googleusercontent.com/aida/ALJJyrBwqIJYyhz6ikySOSMj-ybn2Oe05E1fqf7EB7-IoEp-W8IycHkafpchhznssFl66nkIKaQaKMAV-E2Fcn5WfdaXGNiH2JGxjFirn3zmsCsCu2zefT7FTP9OM3wX_2QWUgLEAGuX-KjBsOkSRUMf4TU_oOHKVqvWUkHBtor-843Bxw6BFL8woIfrVB7_rU--gR5fZOH7K64m6M4-g61HP17NNjP8A0RWESo0gkES_zpjfhfem9oULqe26ce58mEPzFE',
+        ctaHref: '../oceantrade-trade/OceanTradeTrade.html',
+        nextSlug: 'trends',
+        articles: [
+          { id: 'art3', img: 'https://lh3.googleusercontent.com/aida/ALJJyrD7Uj0CmOnXJjGOmDTLjSTBpeKNW0lvXbIRW-hH55fTn2xb7s-9ckhYa5CHvSquI6GcpZXvzIDEIOPrU2DGKhN2n9owrPdHm66jn-TKPvSFrKNWDVYF9p6gMINpdz14EJFsLGGjHYc81xpo-q-cmOX824ykgEvoG_38V53YpDRA_6TUq2jyq4MfOMbrYPgq8A5Tjw_OVi83R4VDQjs-Z0XTpEy-3ufqoLB8gTpKFrPscXphbkuUFrekAfLhserBTOWlc5EN', dateEn: 'Sep 2026', dateVi: 'Tháng 09/2026', catEn: 'IMPORT & EXPORT', catVi: 'XUẤT NHẬP KHẨU', titleEn: 'An Introduction to the Seafood Import and Export Process.', titleVi: 'Giới thiệu quy trình xuất nhập khẩu thủy hải sản quốc tế.', descEn: 'Learn about the key stages involved in product sourcing, commercial coordination, and international food trading.', descVi: 'Tìm hiểu các giai đoạn chính trong tìm nguồn cung, phối hợp thương mại và giao dịch thực phẩm quốc tế.' },
+          { id: 'art8', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCp6y_p7pq8eubbjuthidD6X0RbqAkktyp0apyzCYtvCQHqjhhfwGIzUfajP1ohLGP2lmcmEjRf80HBCf6A31f_LQMyaQDZ6TRWsgGJ5aTsY3J7djtnlWPrCgH9TjQNbC1Zn0bWzarwq8FwAw9EJQL6O5_P8QkTISZLt--b-Oskc1VlcJg10A_p3aZanM_Fm8dcTrCSoozupF9tJEc1JRAJZqSrzwvXx8WNshW-On_FewnrQavhXqdRtx1AfoexosDY2PmP', dateEn: 'Jul 2026', dateVi: 'Tháng 07/2026', catEn: 'IMPORT & EXPORT', catVi: 'XUẤT NHẬP KHẨU', titleEn: 'Coordinating Commercial Documentation Across Border Markets.', titleVi: 'Phối hợp chứng từ thương mại giữa các thị trường xuất nhập khẩu.', descEn: 'Why early alignment on packing lists, health certificates, and labeling requirements prevents port clearance delays.', descVi: 'Lý do việc thống nhất sớm phiếu đóng gói, kiểm dịch và nhãn mác giúp hạn chế chậm trễ thông quan.' }
+        ],
+        en: {
+          breadcrumb: 'TOPIC 03',
+          eyebrow: 'INDUSTRY DOSSIER — TOPIC 03',
+          title: 'International Trade',
+          heroDesc: 'Structured guidance on cross-border import and export workflows, Incoterms alignment, commercial documentation, and partner coordination.',
+          ctaText: 'Explore Import & Export',
+          focusMetric: 'Cross-Border Flow',
+          focusNote: 'Covering commercial terms, pre-sailing document checks, and port-to-port coordination.',
+          execHeading: 'Disciplined Coordination From Commercial Inquiry to Destination Port.',
+          execP1: 'Cross-border food trading succeeds when commercial terms, shipping schedules, and customs paperwork move in lockstep. Early verification of proforma terms, HS codes, and destination labeling prevents costly port delays.',
+          execP2: 'OCEANTRADE manages both outbound Vietnamese seafood exports and inbound frozen food imports with clear, responsive commercial oversight.',
+          pillars: [
+            { tag: 'PILLAR 01', title: 'Clear Incoterms', desc: 'Defined freight, insurance, and risk transfer terms on every contract.' },
+            { tag: 'PILLAR 02', title: 'Pre-Sailing Verification', desc: 'Draft approval of invoices, packing lists, and origin paperwork.' },
+            { tag: 'PILLAR 03', title: 'Two-Way Trade Desk', desc: 'Balanced expertise across export and import commercial operations.' }
+          ],
+          frameworkHeading: 'Operational Pillars of International Food Trade',
+          frameworkCards: [
+            { icon: 'gavel', title: 'Contract Clarity', desc: 'Transparent proforma terms covering specs, volume, and payment.' },
+            { icon: 'assignment_turned_in', title: 'Document Accuracy', desc: 'Verified consignee details, HS codes, and health paperwork.' },
+            { icon: 'directions_boat', title: 'Reefer Scheduling', desc: 'Coordinated container booking and vessel cut-off milestones.' },
+            { icon: 'support_agent', title: 'Proactive Updates', desc: 'Timely status communication from loading to customs release.' }
+          ],
+          articlesHeading: 'Articles in International Trade',
+          nextLabel: '04 — Market Perspectives'
+        },
+        vi: {
+          breadcrumb: 'CHỦ ĐỀ 03',
+          eyebrow: 'HỒ SƠ CHUYÊN NGÀNH — CHỦ ĐỀ 03',
+          title: 'Thương mại Quốc tế',
+          heroDesc: 'Hướng dẫn bài bản về quy trình xuất nhập khẩu xuyên biên giới, điều kiện Incoterms, chứng từ thương mại và phối hợp đối tác.',
+          ctaText: 'Xem Hoạt động Xuất nhập khẩu',
+          focusMetric: 'Giao thương Quốc tế',
+          focusNote: 'Bao quát điều kiện thương mại, rà soát chứng từ trước tàu chạy và phối hợp cảng đi - đến.',
+          execHeading: 'Điều phối Chặt chẽ từ Hỏi hàng Thương mại đến Cảng Đích.',
+          execP1: 'Thương mại thực phẩm xuyên biên giới đạt hiệu quả khi điều khoản hợp đồng, lịch tàu và chứng từ hải quan được đồng bộ từ sớm. Việc đối chiếu mã HS, nhãn mác và phiếu đóng gói trước ngày xuất tàu giúp giảm thiểu rủi ro chậm thông quan.',
+          execP2: 'OCEANTRADE vận hành đồng thời mảng xuất khẩu thủy hải sản và nhập khẩu thực phẩm đông lạnh với quy trình giám sát thương mại rõ ràng.',
+          pillars: [
+            { tag: 'TRỤ CỘT 01', title: 'Minh bạch Incoterms', desc: 'Phân định rõ trách nhiệm cước, bảo hiểm và chuyển giao rủi ro.' },
+            { tag: 'TRỤ CỘT 02', title: 'Rà soát Trước Xuất tàu', desc: 'Duyệt bản nháp hóa đơn, phiếu đóng gói và chứng từ xuất xứ.' },
+            { tag: 'TRỤ CỘT 03', title: 'Thương mại Hai chiều', desc: 'Kinh nghiệm vận hành song song cả hoạt động xuất khẩu và nhập khẩu.' }
+          ],
+          frameworkHeading: 'Trụ cột Vận hành Thương mại Quốc tế',
+          frameworkCards: [
+            { icon: 'gavel', title: 'Hợp đồng Rõ ràng', desc: 'Thống nhất quy cách, sản lượng và điều khoản thanh toán minh bạch.' },
+            { icon: 'assignment_turned_in', title: 'Chứng từ Chính xác', desc: 'Kiểm tra kỹ thông tin người nhận, mã HS và giấy kiểm dịch.' },
+            { icon: 'directions_boat', title: 'Lịch Container Lạnh', desc: 'Phối hợp đặt chỗ tàu và bám sát thời hạn hạ bãi.' },
+            { icon: 'support_agent', title: 'Cập nhật Chủ động', desc: 'Thông báo tiến độ kịp thời từ lúc đóng hàng đến khi thông quan.' }
+          ],
+          articlesHeading: 'Bài viết thuộc Chủ đề Thương mại Quốc tế',
+          nextLabel: '04 — Góc nhìn Thị trường'
+        }
+      },
+      trends: {
+        num: '04',
+        heroImg: 'https://lh3.googleusercontent.com/aida/ALJJyrAnpltlEKmnE4h-8b9uquF_UlvwFOkPB58UUNd042k4rJ187uZGIBhUrYmVUEd4NZfG8el4cUY00UsPCPiiueJeKKRd3E-Sx4jHu_V8-IUtD4PQNpSpKxBG2oLVrewwMbhTaAZOCA3NOR43jWlKEct84xqd5DK30MVGDyyWGkyh_ERwPhr6yg6F9SeHm8tqQDmaZ5W_MBJ1-CSNDtFhRzzLjTZ0PbiPENJDKW3pmNY9o_k2v5sF8PEoCtpvkA',
+        frameworkImg: 'https://lh3.googleusercontent.com/aida/ALJJyrDKdfSooHlb3IzHbSzaO0aRZC0gge26ObK2UAJEzM3CRdKJCqcrz1kJzuJaLeLVvRK3hMNItD83axDYhkxPWrp8VBcMPUrS9W2Yo9l4BCE95hqz3opiuWmawbTMkuSUusyHOJbsw2a_Lvp7-NwltAtmVh6dqXlqfm1u0NENgqzxT0SL7nUFoL4U-Adw9ULv_rdMMBRXdoIDvwzoNI7jiJGhl_mvSielCLvb66qZYkHuUhGSj0kJTFfagaosA_4Vf60d7zFvgQ',
+        ctaHref: '../oceantrade-quality/OceanTradeQuality.html',
+        nextSlug: 'seafood',
+        articles: [
+          { id: 'art4', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDq46jJsghrbEdcLQRqKBgFRrA0gRrYEGo9oApE07Yx_ZrkCBJVONpKVilOKTBJ4WPVMIsBV0G9f9A6gZ19CDSjygjAXY99hb1tEmqgXJxQkfhEZZXIQtNA2WwueGf4dCIx2fGWffRjuKu4L3bgZYzyjzj3kbRxbfh3Y88t3wIdIqXmRDNBMx5B7gcaOEvhNyXmqIdOODcf67XzswY6UQhi0SQQ7S0-xsVRaDQGq17wX3JnP254SVEakm1kyXtrSM0LeJty', dateEn: 'Sep 2026', dateVi: 'Tháng 09/2026', catEn: 'MARKET TRENDS', catVi: 'XU HƯỚNG THỊ TRƯỜNG', titleEn: 'How Global Food Demand Shapes International Trading Opportunities.', titleVi: 'Nhu cầu thực phẩm toàn cầu định hình cơ hội thương mại quốc tế ra sao.', descEn: 'An overview of changing market demand and the importance of understanding customer requirements.', descVi: 'Tổng quan về sự thay đổi của nhu cầu thị trường và tầm quan trọng của việc nắm bắt yêu cầu khách hàng.' },
+          { id: 'featured', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDKdfSooHlb3IzHbSzaO0aRZC0gge26ObK2UAJEzM3CRdKJCqcrz1kJzuJaLeLVvRK3hMNItD83axDYhkxPWrp8VBcMPUrS9W2Yo9l4BCE95hqz3opiuWmawbTMkuSUusyHOJbsw2a_Lvp7-NwltAtmVh6dqXlqfm1u0NENgqzxT0SL7nUFoL4U-Adw9ULv_rdMMBRXdoIDvwzoNI7jiJGhl_mvSielCLvb66qZYkHuUhGSj0kJTFfagaosA_4Vf60d7zFvgQ', dateEn: 'Oct 2026', dateVi: 'Tháng 10/2026', catEn: 'INDUSTRY INSIGHTS', catVi: 'GÓC NHÌN NGÀNH', titleEn: 'Understanding the Changing Landscape of Global Seafood Trade.', titleVi: 'Hiểu về bức tranh đang thay đổi của thương mại thủy hải sản toàn cầu.', descEn: 'Explore the factors shaping seafood sourcing, international trading relationships, and evolving market expectations.', descVi: 'Khám phá các yếu tố định hình nguồn cung thủy hải sản, quan hệ hợp tác quốc tế và kỳ vọng thị trường.' }
+        ],
+        en: {
+          breadcrumb: 'TOPIC 04',
+          eyebrow: 'INDUSTRY DOSSIER — TOPIC 04',
+          title: 'Market Perspectives',
+          heroDesc: 'Tracking evolving global food demand, portion-control preferences, and long-term partnership trends across B2B seafood and frozen food markets.',
+          ctaText: 'Explore Quality Standards',
+          focusMetric: 'Demand & Trends',
+          focusNote: 'Insights into buyer expectations, value-added cuts, and regional market alignment.',
+          execHeading: 'Adapting Product Assortments to Evolving Global Food Demand.',
+          execP1: 'Wholesale, foodservice, and retail buyers increasingly favor consistent portion sizing, clean-trimmed cuts, and reliable year-round supply programs. Understanding how regional markets evolve helps trading partners stay commercially relevant.',
+          execP2: 'OCEANTRADE combines market observation with practical sourcing flexibility to support long-term partner growth.',
+          pillars: [
+            { tag: 'PILLAR 01', title: 'Portion-Controlled Cuts', desc: 'Growing demand for uniform weights that simplify kitchen prep.' },
+            { tag: 'PILLAR 02', title: 'Program Continuity', desc: 'Shift from spot buying to scheduled multi-shipment supply.' },
+            { tag: 'PILLAR 03', title: 'Regional Tailoring', desc: 'Aligning species, glazing, and carton sizes to local channels.' }
+          ],
+          frameworkHeading: 'Market Signals Shaping B2B Food Trading',
+          frameworkCards: [
+            { icon: 'trending_up', title: 'Demand Alignment', desc: 'Matching procurement assortments with active foodservice trends.' },
+            { icon: 'tune', title: 'Flexible Specs', desc: 'Adapting pack weights and trim grades for specific buyer channels.' },
+            { icon: 'public', title: 'Multi-Market Reach', desc: 'Serving diverse regional expectations with clear communication.' },
+            { icon: 'verified', title: 'Quality Consistency', desc: 'Delivering repeatable standards across consecutive orders.' }
+          ],
+          articlesHeading: 'Articles in Market Perspectives',
+          nextLabel: '01 — Seafood Industry'
+        },
+        vi: {
+          breadcrumb: 'CHỦ ĐỀ 04',
+          eyebrow: 'HỒ SƠ CHUYÊN NGÀNH — CHỦ ĐỀ 04',
+          title: 'Góc nhìn Thị trường',
+          heroDesc: 'Theo dõi sự dịch chuyển nhu cầu thực phẩm toàn cầu, xu hướng định lượng chuẩn và hợp tác dài hạn trong thương mại thủy sản và đông lạnh.',
+          ctaText: 'Xem Tiêu chuẩn Chất lượng',
+          focusMetric: 'Nhu cầu & Xu hướng',
+          focusNote: 'Phân tích kỳ vọng đối tác, sản phẩm cắt gọn và sự phù hợp theo từng thị trường.',
+          execHeading: 'Điều chỉnh Danh mục Sản phẩm Bám sát Nhu cầu Thực phẩm Toàn cầu.',
+          execP1: 'Các nhà phân phối sỉ, chuỗi nhà hàng và bán lẻ ngày càng ưu tiên sản phẩm định lượng đồng đều, sơ chế sạch và kế hoạch cung ứng ổn định quanh năm. Nắm bắt xu hướng giúp các bên thương mại tối ưu hiệu quả kinh doanh.',
+          execP2: 'OCEANTRADE kết hợp sự am hiểu thị trường với khả năng kết nối nguồn hàng linh hoạt để đồng hành cùng đối tác.',
+          pillars: [
+            { tag: 'TRỤ CỘT 01', title: 'Định lượng Chuẩn hóa', desc: 'Nhu cầu tăng cao với sản phẩm chia phần đồng đều cho bếp ăn.' },
+            { tag: 'TRỤ CỘT 02', title: 'Cung ứng Liên tục', desc: 'Chuyển dịch từ mua đơn lẻ sang kế hoạch giao hàng định kỳ.' },
+            { tag: 'TRỤ CỘT 03', title: 'Tùy biến Bản địa', desc: 'Điều chỉnh chủng loại, mạ băng và quy cách thùng theo khu vực.' }
+          ],
+          frameworkHeading: 'Tín hiệu Thị trường Định hình Thương mại B2B',
+          frameworkCards: [
+            { icon: 'trending_up', title: 'Bám sát Nhu cầu', desc: 'Kết nối danh mục nguồn hàng sát với xu hướng tiêu thụ thực tế.' },
+            { icon: 'tune', title: 'Quy cách Linh hoạt', desc: 'Điều chỉnh trọng lượng đóng gói và phân hạng theo kênh bán.' },
+            { icon: 'public', title: 'Đa dạng Thị trường', desc: 'Đáp ứng tiêu chuẩn riêng của từng khu vực nhập khẩu.' },
+            { icon: 'verified', title: 'Ổn định Chất lượng', desc: 'Duy trì chuẩn mực đồng nhất qua các đơn hàng nối tiếp.' }
+          ],
+          articlesHeading: 'Bài viết thuộc Chủ đề Góc nhìn Thị trường',
+          nextLabel: '01 — Ngành Thủy hải sản'
+        }
+      }
+    };
+
+    var i18n = {
+      en: {
+        nav_home: 'Home',
+        nav_about: 'About Us',
+        nav_products: 'Products',
+        nav_seafood: 'Seafood',
+        nav_seafood_sub: 'Shrimp, Salmon, White Fish, Squid',
+        nav_frozen: 'Frozen Food',
+        nav_frozen_sub: 'Frozen Meat, Poultry & Processed',
+        nav_trade: 'Import & Export',
+        nav_quality: 'Quality',
+        nav_news: 'News & Insights',
+        nav_contact: 'Contact',
+        cta_quote: 'Request a Quote',
+        cta_contact: 'Contact Us',
+        back_news: 'Back to News & Insights',
+        dossier_index_lbl: 'Strategic Focus',
+        switch_topic_lbl: 'Switch Topic:',
+        sw_t_seafood: '01 Seafood Industry',
+        sw_t_frozen: '02 Frozen Food',
+        sw_t_trade: '03 International Trade',
+        sw_t_trends: '04 Market Perspectives',
+        exec_eyebrow: 'Executive Overview',
+        framework_eyebrow: 'Commercial Framework',
+        curated_eyebrow: 'Curated Reading',
+        view_all_news: 'View All Articles',
+        next_topic_eyebrow: 'Explore Next Strategic Topic',
+        next_topic_cta: 'Open Topic Dossier',
+        read_article: 'Read Article',
+        cta_heading: "Let's Build a Reliable<br>Trading Partnership.",
+        cta_desc: "Looking for quality seafood and frozen food products, or a dependable trading partner? Let's start a conversation.",
+        footer_desc: 'Connecting Quality Products. Building Global Partnerships. International B2B trading in seafood and frozen food.',
+        footer_links_title: 'Quick Links',
+        footer_products_title: 'Our Products',
+        footer_info_title: 'Business Info',
+        footer_address: 'District 1, Ho Chi Minh City, Vietnam',
+        footer_inquiry_title: 'Business Inquiry',
+        footer_inquiry_desc: 'Send us your product specifications or import/export inquiry.',
+        footer_copy: '© 2026 OCEANTRADE. All rights reserved.',
+        footer_privacy: 'Privacy Policy',
+        footer_terms: 'Terms of Service',
+        modal_eyebrow: 'B2B Trade Inquiry',
+        modal_company: 'Company Name',
+        modal_email: 'Business Email',
+        modal_division: 'Division',
+        modal_notes: 'Product Specifications & Requirements',
+        modal_thanks: 'Thank you. Your commercial inquiry has been recorded for our trading desk.',
+        modal_cancel: 'Cancel',
+        modal_submit: 'Send Inquiry'
+      },
+      vi: {
+        nav_home: 'Trang chủ',
+        nav_about: 'Giới thiệu',
+        nav_products: 'Sản phẩm',
+        nav_seafood: 'Thủy hải sản',
+        nav_seafood_sub: 'Tôm, Cá hồi, Cá thịt trắng, Mực',
+        nav_frozen: 'Thực phẩm đông lạnh',
+        nav_frozen_sub: 'Thịt đông lạnh, Gia cầm & Chế biến',
+        nav_trade: 'Xuất nhập khẩu',
+        nav_quality: 'Chất lượng',
+        nav_news: 'Tin tức & Góc nhìn',
+        nav_contact: 'Liên hệ',
+        cta_quote: 'Yêu cầu báo giá',
+        cta_contact: 'Liên hệ ngay',
+        back_news: 'Quay lại Tin tức & Góc nhìn',
+        dossier_index_lbl: 'Trọng tâm Chiến lược',
+        switch_topic_lbl: 'Chuyển Chủ đề:',
+        sw_t_seafood: '01 Ngành Thủy hải sản',
+        sw_t_frozen: '02 Thực phẩm Đông lạnh',
+        sw_t_trade: '03 Thương mại Quốc tế',
+        sw_t_trends: '04 Góc nhìn Thị trường',
+        exec_eyebrow: 'Tổng quan Điều hành',
+        framework_eyebrow: 'Khung Chuẩn Thương mại',
+        curated_eyebrow: 'Bài viết Chọn lọc',
+        view_all_news: 'Xem tất cả bài viết',
+        next_topic_eyebrow: 'Khám phá Chủ đề Tiếp theo',
+        next_topic_cta: 'Mở Hồ sơ Chủ đề',
+        read_article: 'Đọc bài viết',
+        cta_heading: 'Cùng xây dựng quan hệ<br>hợp tác thương mại tin cậy.',
+        cta_desc: 'Quý đối tác đang tìm kiếm nguồn hàng thủy hải sản, thực phẩm đông lạnh chất lượng hoặc đối tác thương mại uy tín? Hãy kết nối với chúng tôi.',
+        footer_desc: 'Kết nối sản phẩm chất lượng. Xây dựng đối tác toàn cầu. Thương mại B2B quốc tế về thủy hải sản và thực phẩm đông lạnh.',
+        footer_links_title: 'Liên kết nhanh',
+        footer_products_title: 'Sản phẩm',
+        footer_info_title: 'Thông tin doanh nghiệp',
+        footer_address: 'Quận 1, TP. Hồ Chí Minh, Việt Nam',
+        footer_inquiry_title: 'Yêu cầu báo giá',
+        footer_inquiry_desc: 'Gửi quy cách sản phẩm hoặc nhu cầu xuất nhập khẩu của Quý đối tác.',
+        footer_copy: '© 2026 OCEANTRADE. Bản quyền thuộc về OceanTrade.',
+        footer_privacy: 'Chính sách bảo mật',
+        footer_terms: 'Điều khoản sử dụng',
+        modal_eyebrow: 'Yêu cầu giao dịch B2B',
+        modal_company: 'Tên doanh nghiệp',
+        modal_email: 'Email doanh nghiệp',
+        modal_division: 'Lĩnh vực',
+        modal_notes: 'Quy cách sản phẩm & Yêu cầu',
+        modal_thanks: 'Cảm ơn Quý đối tác. Yêu cầu thương mại đã được ghi nhận tới bộ phận kinh doanh.',
+        modal_cancel: 'Hủy',
+        modal_submit: 'Gửi yêu cầu'
+      }
+    };
+
+    var currentTopic = 'seafood';
+    var currentLang = 'en';
+
+    function renderTopic() {
+      var topic = topicsData[currentTopic] || topicsData.seafood;
+      var t = topic[currentLang] || topic.en;
+      var readLbl = (i18n[currentLang] || i18n.en).read_article;
+
+      document.getElementById('topic-hero-img').src = topic.heroImg;
+      document.getElementById('topic-framework-img').src = topic.frameworkImg;
+      document.getElementById('topic-breadcrumb').textContent = t.breadcrumb;
+      document.getElementById('topic-eyebrow').textContent = t.eyebrow;
+      document.getElementById('topic-title').textContent = t.title;
+      document.getElementById('topic-hero-desc').textContent = t.heroDesc;
+      document.getElementById('topic-division-cta').href = topic.ctaHref;
+      document.getElementById('topic-division-cta-text').textContent = t.ctaText;
+      document.getElementById('topic-focus-metric').textContent = t.focusMetric;
+      document.getElementById('topic-number').textContent = topic.num;
+      document.getElementById('topic-focus-note').textContent = t.focusNote;
+
+      document.getElementById('topic-exec-heading').textContent = t.execHeading;
+      document.getElementById('topic-exec-p1').textContent = t.execP1;
+      document.getElementById('topic-exec-p2').textContent = t.execP2;
+
+      document.getElementById('topic-scope-cards').innerHTML = t.pillars.map(function (p, idx) {
+        var bg = idx === 0 ? 'bg-ice-blue text-on-ice-blue' : 'bg-warm-white text-on-warm-white';
+        return '<div class="' + bg + ' border border-outline rounded-md p-gutter-lg">' +
+          '<div class="flex items-center justify-between mb-gutter-xs">' +
+            '<span class="font-label text-label-sm uppercase text-ocean-blue">' + p.tag + '</span>' +
+            '<span class="font-display text-title-lg text-ocean-blue tabular-nums">0' + (idx + 1) + '</span>' +
+          '</div>' +
+          '<h3 class="font-title text-title-md text-deep-navy mb-1">' + p.title + '</h3>' +
+          '<p class="font-body text-body-md text-text-dark/85">' + p.desc + '</p>' +
+        '</div>';
+      }).join('');
+
+      document.getElementById('topic-framework-heading').textContent = t.frameworkHeading;
+      document.getElementById('topic-framework-grid').innerHTML = t.frameworkCards.map(function (c) {
+        return '<div class="border border-outline-dark rounded-md p-gutter-lg bg-deep-navy">' +
+          '<span class="material-symbols-outlined text-accent-aqua text-headline-md-mobile mb-gutter-sm block" aria-hidden="true">' + c.icon + '</span>' +
+          '<h3 class="font-title text-title-md text-on-deep-navy mb-1">' + c.title + '</h3>' +
+          '<p class="font-body text-body-md text-ice-blue">' + c.desc + '</p>' +
+        '</div>';
+      }).join('');
+
+      document.getElementById('topic-articles-heading').textContent = t.articlesHeading;
+      document.getElementById('topic-articles-grid').innerHTML = topic.articles.map(function (art) {
+        var title = currentLang === 'vi' ? art.titleVi : art.titleEn;
+        var desc = currentLang === 'vi' ? art.descVi : art.descEn;
+        var cat = currentLang === 'vi' ? art.catVi : art.catEn;
+        var date = currentLang === 'vi' ? art.dateVi : art.dateEn;
+        var href = '../oceantrade-post-detail/OceanTradePostDetail.html?post=' + art.id;
+        return '<article class="bg-pure-white border border-outline rounded-md overflow-hidden flex flex-col justify-between group">' +
+          '<div class="overflow-hidden border-b border-outline">' +
+            '<a href="' + href + '" class="block w-full h-full">' +
+              '<img src="' + art.img + '" alt="' + title + '" class="w-full h-[240px] object-cover object-center transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">' +
+            '</a>' +
+          '</div>' +
+          '<div class="p-gutter-lg lg:p-gutter-xl flex-1 flex flex-col justify-between gap-gutter-md">' +
+            '<div>' +
+              '<span class="block font-label text-label-sm uppercase text-ocean-blue mb-gutter-xs">' + cat + '</span>' +
+              '<h3 class="font-headline text-headline-md-mobile text-deep-navy text-balance mb-gutter-sm">' +
+                '<a href="' + href + '" class="hover:text-ocean-blue group-hover:text-ocean-blue transition-colors duration-state-change">' + title + '</a>' +
+              '</h3>' +
+              '<p class="font-body text-body-md text-text-dark/85 text-pretty">' + desc + '</p>' +
+            '</div>' +
+            '<div class="pt-gutter-md border-t border-outline flex items-center justify-between">' +
+              '<span class="font-body text-body-md text-text-dark/75 tabular-nums">' + date + '</span>' +
+              '<a href="' + href + '" class="editorial-link font-label text-label-md uppercase text-deep-navy hover:text-ocean-blue transition-colors duration-state-change">' +
+                '<span>' + readLbl + '</span>' +
+                '<span class="material-symbols-outlined text-body-lg ml-1.5" aria-hidden="true">arrow_forward</span>' +
+              '</a>' +
+            '</div>' +
+          '</div>' +
+        '</article>';
+      }).join('');
+
+      document.getElementById('next-topic-label').textContent = t.nextLabel;
+      document.getElementById('next-topic-btn').setAttribute('onclick', "loadTopic('" + topic.nextSlug + "'); window.scrollTo({top:0,behavior:'smooth'});");
+    }
+
+    function loadTopic(slug) {
+      if (topicsData[slug]) {
+        currentTopic = slug;
+        renderTopic();
+      }
+    }
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      var dict = i18n[lang] || i18n.en;
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-i18n]').forEach(function (el) {
+        var key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.innerHTML = dict[key];
+        }
+      });
+      renderTopic();
+      document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        var active = btn.getAttribute('data-lang-btn') === lang;
+        if (btn.closest('header') || btn.closest('#mobile-drawer')) {
+          if (active) {
+            btn.classList.add('bg-accent-aqua', 'text-on-accent-aqua');
+            btn.classList.remove('opacity-80');
+          } else {
+            btn.classList.remove('bg-accent-aqua', 'text-on-accent-aqua');
+            btn.classList.add('opacity-80');
+          }
+        } else {
+          if (active) {
+            btn.classList.add('text-accent-aqua');
+          } else {
+            btn.classList.remove('text-accent-aqua');
+          }
+        }
+      });
+    }
+
+    function syncLanguageHeights() {
+      var sections = Array.from(document.querySelectorAll('main > section'));
+      if (!sections.length) return;
+      var savedLang = currentLang;
+      sections.forEach(function (s) { s.style.minHeight = ''; });
+
+      applyLanguage('en');
+      var enHeights = sections.map(function (s) { return s.getBoundingClientRect().height; });
+
+      applyLanguage('vi');
+      var viHeights = sections.map(function (s) { return s.getBoundingClientRect().height; });
+
+      sections.forEach(function (s, idx) {
+        var maxH = Math.ceil(Math.max(enHeights[idx], viHeights[idx]));
+        s.style.minHeight = maxH + 'px';
+      });
+
+      applyLanguage(savedLang);
+    }
+
+    document.querySelectorAll('.lang-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        applyLanguage(btn.getAttribute('data-lang-btn'));
+      });
+    });
+
+    (function initFromQuery() {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var t = params.get('topic');
+        if (t && topicsData[t]) {
+          currentTopic = t;
+        }
+      } catch (e) {}
+      renderTopic();
+    })();
+
+    window.addEventListener('load', syncLanguageHeights);
+    window.addEventListener('resize', function () {
+      clearTimeout(window.__otResizeTimer);
+      window.__otResizeTimer = setTimeout(syncLanguageHeights, 120);
+    });
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(syncLanguageHeights);
+    }
+    syncLanguageHeights();
+  
+    // Page Top button
+    (function () {
+      var pageTopBtn = document.getElementById('page-top-btn');
+      if (!pageTopBtn) return;
+      function togglePageTop() {
+        if (window.scrollY > 320) {
+          pageTopBtn.classList.remove('opacity-0', 'translate-y-3', 'pointer-events-none');
+          pageTopBtn.classList.add('opacity-100', 'translate-y-0');
+        } else {
+          pageTopBtn.classList.add('opacity-0', 'translate-y-3', 'pointer-events-none');
+          pageTopBtn.classList.remove('opacity-100', 'translate-y-0');
+        }
+      }
+      window.addEventListener('scroll', togglePageTop, { passive: true });
+      pageTopBtn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+      togglePageTop();
+    })();
+
+  </script>
+
+
+</body></html>
